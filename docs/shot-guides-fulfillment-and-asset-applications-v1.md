@@ -148,7 +148,7 @@ The application names its source, so a delivered file can be traced to the image
 
 ## 6. Worked example
 
-A synthetic bath catalog, planned for the AP demonstration base:
+A synthetic bath catalog, planned for the **pipeline** demonstration base:
 - **Products:** a ceramic vessel; a white terry towel in two sizes, bath and sheet; an oat waffle hand towel.
 - **Two product-page guides,** each with four images:
   - Ceramic vessel: front; three-quarter; glaze detail; in a setting, as needed;

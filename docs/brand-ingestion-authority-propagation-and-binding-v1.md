@@ -153,7 +153,7 @@ topology as ceremony and would reduce no decision-relevant uncertainty.
 Roles are functional and may coincide. What must be locatable is the delegation, not the job
 title.
 
-- **An AP operator has no client normative or binding authority merely by being the operator.**
+- **A pipeline operator has no client normative or binding authority merely by being the operator.**
   A client may explicitly delegate a bounded normative-validation or decision-making role; that
   delegation, its scope, and its recourse must be locatable.
 - **Subject-matter expertise is not authorization.** A person may be an expert, an authorized

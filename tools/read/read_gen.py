@@ -2,9 +2,9 @@
 """read_gen.py -- builds a repository's site with reading pages generated from its Markdown.
 
 Adapted from apexSolarKiss/method-ASK@5e3a332164b2973d9eea2337ddeed825ae56ad4d
-tools/read/read_gen.py (PRG-023). The renderer, the gates and the page markup
-are method-ASK's; what differed by repository moved into tools/read/declared.json:
-the identity strings, the chrome's stylesheet, script and wordmark paths, the
+tools/read/read_gen.py (PRG-023). The original renderer, gates and markup
+came from method-ASK. Local changes support the pipe identity. Repository-specific settings moved into tools/read/declared.json:
+the identity strings, the chrome's stylesheet, script and mark paths, the
 site directory (docs/ or the repository root), an authored home page in place
 of a generated one, several front doors, document collections, an explicit
 output name per entry, a declared default hold for the Markdown under a
@@ -117,9 +117,9 @@ ALLOWED_SCHEMES = ("http", "https", "mailto")
 RAW_TEXT_MARKERS = ("<!", "<?", "</script")
 OUTPUT_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*\.html$")
 OUTPUT_DIR = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
-# the declaration's identity strings: the repository's name in the breadcrumb and page titles, and the documents
+# the declaration's identity strings: a short breadcrumb name, full page title, and the documents
 # index's and source views' copy
-IDENTITY_KEYS = ("name", "index_description", "index_lede", "documents_title", "records_intro", "source_note",
+IDENTITY_KEYS = ("name", "title", "index_description", "index_lede", "documents_title", "records_intro", "source_note",
                  "source_card")
 # The breadcrumb's ancestors above the repository, outermost first, when the declaration names none. A declared
 # "ancestry" replaces the whole chain; these two entries reproduce the chain this copy rendered before the key existed.
@@ -420,7 +420,7 @@ def config_problems(tree):
             out.append("STRUCTURE-CHROME  chrome.%s: the site paths every generated page loads" % key)
     for key in ("logo_light", "logo_dark"):
         if not chrome.get(key):
-            out.append("STRUCTURE-CHROME  chrome.%s: the wordmark's site path" % key)
+            out.append("STRUCTURE-CHROME  chrome.%s: the mark's site path" % key)
     prev = cfg.get("link_preview") if isinstance(cfg.get("link_preview"), dict) else {}
     for key in PREVIEW_KEYS:
         if not isinstance(prev.get(key), str) or not prev.get(key):
@@ -1296,7 +1296,7 @@ HOME_CSS = """
   .doc-cards .surface-panel-support { overflow-wrap: anywhere; }
 """
 
-# The stylesheets and scripts every generated page loads, and the wordmark pair, are the declaration's "chrome":
+# The stylesheets and scripts every generated page loads, and the compact mark pair, are the declaration's "chrome":
 # site-relative paths, the stylesheets in surface-document.html's order with the shell's two carriers around it.
 
 
@@ -1420,6 +1420,21 @@ def front_door_preview_problems(tree, fd, image_path):
     return out
 
 
+def browser_icons(tree, page):
+    """Use the same relative, theme-aware set as the authored pages."""
+    def asset(filename):
+        return esc(tree.rel(page, "assets/pipeline/" + filename))
+
+    tags = []
+    for size in (16, 32, 64):
+        for suffix, media in (("", ""), ("-dark", ' media="(prefers-color-scheme: dark)"')):
+            tags.append('<link rel="icon" type="image/png" sizes="%dx%d"%s href="%s">' %
+                        (size, size, media, asset("icon-%d%s.png" % (size, suffix))))
+    tags.append('<link rel="icon" type="image/svg+xml" sizes="any" href="%s">' % asset("favicon.svg"))
+    tags.append('<link rel="apple-touch-icon" sizes="180x180" href="%s">' % asset("apple-touch-icon.png"))
+    return "\n".join(tags) + "\n"
+
+
 def head_block(tree, page, title, description, css, metas):
     meta_lines = "".join('<meta name="%s" content="%s">\n' % (esc(k), esc(v)) for k, v in metas)
     links = "".join('<link rel="stylesheet" href="%s">\n' % esc(tree.rel(page, s)) for s in tree.cfg["chrome"]["stylesheets"])
@@ -1430,16 +1445,14 @@ def head_block(tree, page, title, description, css, metas):
             "<meta name=\"generator\" content=\"tools/read/read_gen.py %s\">\n%s"
             "<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.\n"
             "     Build output: never committed; the Markdown is the source. -->\n"
-            "<link rel=\"icon\" type=\"image/svg+xml\" href=\"%s\">\n"
-            "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"%s\">\n"
-            "<link rel=\"apple-touch-icon\" href=\"%s\">\n"
+            "%s"
             "%s<style>%s</style>\n</head>\n") % (
         esc(title), esc(description), preview_block(tree, page, title, description), PAGE_FORMAT, meta_lines,
-        tree.rel(page, "favicon.svg"), tree.rel(page, "favicon-32.png"), tree.rel(page, "apple-touch-icon.png"), links, css)
+        browser_icons(tree, page), links, css)
 
 
 def shell_open(tree, page, crumb_tail, lede=""):
-    """The shell's header. The mark and the breadcrumb's repository name both link the home page; on the generated
+    """The shell's header. The mark and the breadcrumb's short name both link the home page; on the generated
     home page itself crumb_tail is None and the name is the current leaf."""
     name = tree.ident["name"]
     mark, mark_label = tree.home_path(), "%s home" % name
@@ -1453,8 +1466,8 @@ def shell_open(tree, page, crumb_tail, lede=""):
                 % (esc(tree.rel(page, tree.home_path())), esc(name), crumb_tail))
     return ("<body>\n<div class=\"surface\">\n  <header class=\"surface-head\">\n    <div class=\"surface-head-main\">\n"
             "      <a class=\"surface-mark\" href=\"%(home)s\" aria-label=\"%(mark_label)s\">\n"
-            "        <img class=\"surface-mark-light\" src=\"%(light)s\" alt=\"\" aria-hidden=\"true\" width=\"2160\" height=\"974\">\n"
-            "        <img class=\"surface-mark-dark\" src=\"%(dark)s\" alt=\"\" aria-hidden=\"true\" width=\"2160\" height=\"974\">\n"
+            "        <img class=\"surface-mark-light pipeline-compact-symbol\" src=\"%(light)s\" alt=\"\" aria-hidden=\"true\" width=\"320\" height=\"162\">\n"
+            "        <img class=\"surface-mark-dark pipeline-compact-symbol\" src=\"%(dark)s\" alt=\"\" aria-hidden=\"true\" width=\"320\" height=\"162\">\n"
             "      </a>\n"
             "      <nav class=\"surface-breadcrumb\" aria-label=\"Breadcrumb\">\n"
             "        <h1 class=\"surface-title\">%(ancestry)s%(here)s</h1>\n"
@@ -1481,7 +1494,7 @@ def off_path(tree):
 
 def shell_close(tree, page, footer_actions, nav_local, nav_utilities):
     return ("  </main>\n\n  <footer class=\"surface-footer\">\n    %s\n  </footer>\n\n"
-            "  <template class=\"surface-nav-source\">\n    <ul class=\"surface-nav-local\">\n%s    </ul>\n"
+            "  <template class=\"surface-nav-source\" data-nav-trigger-label=\"Open pipeline navigation\" data-nav-panel-label=\"pipeline navigation\">\n    <ul class=\"surface-nav-local\">\n%s    </ul>\n"
             "    <p class=\"surface-nav-utilities\">\n      %s\n    </p>\n  </template>\n\n</div>\n%s</body>\n</html>\n") % (
         "\n    ".join(footer_actions), nav_local, "\n      ".join(nav_utilities),
         "".join('<script src="%s"></script>\n' % esc(tree.rel(page, s)) for s in tree.cfg["chrome"]["scripts"]))
@@ -1556,7 +1569,7 @@ def render_document(tree, entry, report):
             siblings.append("      <li data-surface-nav-current></li>\n")
         else:
             siblings.append('      <li><a href="%s">%s</a></li>\n' % (esc(tree.rel(page, tree.page_path(d["path"]))), esc(d["label"])))
-    doc = head_block(tree, page, tree.ident["name"] + " // " + entry["label"], title, LOCAL_CSS + CHROME_CSS,
+    doc = head_block(tree, page, tree.ident["title"] + " // " + entry["label"], title, LOCAL_CSS + CHROME_CSS,
                      [("source-path", path), ("source-sha256", sha256(raw))])
     doc += shell_open(tree, page, crumb(tree, page, entry["label"]))
     doc += '<article class="doc-flow">\n' + body + "</article>\n"
@@ -1596,7 +1609,7 @@ def render_source(tree, entry):
     fl = tree.ident["front_link"]
     diagrams = tree.rel(page, fl["href"])
     index = tree.rel(page, tree.index_path())
-    doc = head_block(tree, page, tree.ident["name"] + " // " + name, "Read-only source view of " + path, SOURCE_CSS + CHROME_CSS,
+    doc = head_block(tree, page, tree.ident["title"] + " // " + name, "Read-only source view of " + path, SOURCE_CSS + CHROME_CSS,
                      [("source-path", path), ("source-sha256", sha256(raw))])
     doc += shell_open(tree, page, '<a href="%s">%s</a> <span class="sep" aria-hidden="true">//</span> '
                                   '<span class="page" aria-current="page">%s</span>'
@@ -1669,10 +1682,11 @@ def render_index(tree, report):
                     '<a class="surface-text-link" href="%s" target="_blank" rel="noopener">GitHub</a></li>'
                     % (esc(h["under"]), esc(h["reason"]), esc(tree.github(h["under"].rstrip("/"), kind="tree"))))
     name = tree.ident["name"]
-    doc = head_block(tree, page, name + " // documents", tree.ident["index_description"],
+    doc = head_block(tree, page, tree.ident["title"] + " // documents", tree.ident["index_description"],
                      LOCAL_CSS + CHROME_CSS + INDEX_CSS, [])
     doc += shell_open(tree, page, '<span class="page" aria-current="page">documents</span>',
-                      '      <p class="surface-lede">%s</p>\n' % txt(tree.ident["index_lede"]))
+                      '      <p class="surface-lede"><strong>%s</strong>’s %s</p>\n'
+                      % (txt(name), txt(tree.ident["index_lede"])))
     doc += '<div class="doc-flow doc-index">\n'
     doc += ('<section class="doc-section">\n<h2 class="doc-section-title">%s</h2>\n' % txt(tree.ident["documents_title"])
             + cards(cfg["documents"], "document") + "</section>\n")
@@ -1723,7 +1737,7 @@ def render_home(tree):
                      % (esc(href), ' target="_blank" rel="noopener"' if external else "", esc(r["label"]), esc(r["support"])))
         if not external:
             local.append('          <li><a href="%s">%s</a></li>\n' % (esc(href), esc(r["label"])))
-    doc = head_block(tree, page, tree.ident["name"], home["description"], LOCAL_CSS + CHROME_CSS + INDEX_CSS + HOME_CSS, [])
+    doc = head_block(tree, page, tree.ident["title"], home["description"], LOCAL_CSS + CHROME_CSS + INDEX_CSS + HOME_CSS, [])
     doc += shell_open(tree, page, None, '      <p class="surface-lede">%s</p>\n' % esc(home["lede"]))
     doc += '<div class="doc-cards">\n' + "\n".join(cards) + "\n</div>\n"
     repo = "https://github.com/" + cfg["repo"]

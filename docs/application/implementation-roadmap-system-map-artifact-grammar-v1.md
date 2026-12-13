@@ -18,7 +18,7 @@ not visual rendering specification
 self-superseding when a later application artifact grammar absorbs it or supersedes it
 ```
 
-This artifact defines the grammar for one generated-output substrate of the asset-pipeline-ASK layered IA: a hybrid implementation roadmap + system map deliverable produced by applying the repository's working ontology against a specific deployment context. It is application-layer guidance, not architecture-front-door doctrine. The architecture remains aesthetic-agnostic; the grammar remains substrate-shape-specific.
+This artifact defines the grammar for one generated-output substrate of the **pipeline** layered IA: a hybrid implementation roadmap + system map deliverable produced by applying the repository's working ontology against a specific deployment context. It is application-layer guidance, not architecture-front-door doctrine. The architecture remains aesthetic-agnostic; the grammar remains substrate-shape-specific.
 
 The repository carries evidence of architecture (operational findings; decision surfaces; pressure tests; milestones; structured IA enumeration). It does not yet carry grammars of generated outputs. This artifact is one such grammar.
 

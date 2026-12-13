@@ -1,9 +1,9 @@
-asset-pipeline-ASK
+Ceci n’est pas une pipeline
 Copyright 2026 Andrew S Klug // ASK
 
 This product includes original documentation, workflow architecture,
 information-architecture patterns, examples, and related materials developed
-for asset-pipeline-ASK.
+for pipeline.
 
 This product also includes unmodified components from design-system-ASK
 (github.com/apexSolarKiss/design-system-ASK), including the vendored Tier 1 +
@@ -11,14 +11,15 @@ Tier 2 foundations, the Spectral State and Three Functions profiles, and
 design-system-owned static and interactive diagram render support under
 docs/diagrams/, the surface-shell pattern, the surface-panel, surface-action,
 surface-text-link, surface-document and surface-treatments visual rules, and
-the ASK wordmark pair used by docs/index.html and docs/diagrams/index.html,
+the historical ASK wordmark pair in docs/diagrams/_dsa-surface/assets/,
 and, vendored under tools/read/carriers/ for the site's reading pages, the
 surface-text-link, surface-document and surface-treatments visual rules and
 the surface-document overflow helper.
 
-This product also includes the AP-ASK wordmark, docs/logo-AP-ASK.svg,
-which is derived from the ASK wordmark, and the AP-ASK social card,
-docs/og-image.png, rendered from docs/logo-AP-ASK.svg.
+The historic AP-ASK wordmark in docs/logo-AP-ASK.svg derives from the ASK
+wordmark. The project artwork, icons, and social card derive from Andrew S
+Klug’s original composition. ASK licenses its rights in this artwork under
+the Apache License, Version 2.0. See docs/notices/pipeline-artwork.txt.
 
 design-system-ASK
 Copyright 2026 Andrew S Klug // ASK

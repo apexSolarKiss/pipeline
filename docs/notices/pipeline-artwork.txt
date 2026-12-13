@@ -1,0 +1,15 @@
+Ceci n’est pas une pipeline // identity artwork
+Copyright 2026 Andrew S Klug // ASK
+
+The original ASK composition uses the luminous pipe, Orbitron Regular
+lettering and the design-system-ASK light gradient. Its source is
+Ceci-nest-pas-une-pipeline-square-sentence-case.tiff, 2752 × 2752, sRGB.
+Its web adaptations include the light and dark pipe and caption, complete
+lockups, compact marks, browser icons and landscape share card.
+
+ASK licenses its rights in this artwork under the Apache License, Version 2.0.
+Third-party materials retain their own terms. The lettering is supplied
+as artwork. This package does not distribute an Orbitron font file.
+
+https://github.com/apexSolarKiss/pipeline/blob/main/LICENSE
+https://github.com/apexSolarKiss/pipeline/blob/main/NOTICE

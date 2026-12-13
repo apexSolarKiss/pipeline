@@ -1,6 +1,6 @@
 # tools/shot-planning
 
-This folder holds the eight automation scripts that plan and apply product-page images in the AP-ASK demo base's four-workflow extension (S1–S8), and the script step that assembles Snapshot's reference list, with their tests. They put into the base the model in [Shot Guides, Fulfillment and Asset Applications](../../docs/shot-guides-fulfillment-and-asset-applications-v1.md):
+This folder holds the eight automation scripts that plan and apply product-page images in the **pipeline** demo base's four-workflow extension (S1–S8), and the script step that assembles Snapshot's reference list, with their tests. They put into the base the model in [Shot Guides, Fulfillment and Asset Applications](../../docs/shot-guides-fulfillment-and-asset-applications-v1.md):
 
 - a shot guide is adopted as a whole definition;
 - an output slot, a shot and an asset application are three different records;

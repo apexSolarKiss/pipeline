@@ -232,7 +232,7 @@ in the two earlier corpus runs. Its ownership and placement in the architecture 
 the brand owns the upstream grammar and context owns the setup — remain architectural
 claims, not something a blind corpus proves. This is the local form of the
 method-level `bounded generativity` primitive
-(defined and owned at method-ASK); stated here in AP terms only.
+(defined and owned at method-ASK); stated here in **pipeline** terms only.
 
 Language supplies the upstream grammar; setup narrows a context-specific aperture; and
 references and constraints can govern either layer. This is the visual-payload instance
@@ -292,7 +292,7 @@ not carry them forward as current scores. A real conformance test needs specific
 - aesthetic-agnostic; no real-brand examples;
 - references remain the orthogonal function axis, not a peer visual dimension or an
   independent Axis-B source branch;
-- the `bounded generativity` relation is stated in AP terms; no method doctrine is
+- the `bounded generativity` relation is stated in **pipeline** terms; no method doctrine is
   restated;
 - the normative-force section is a bridge to existing vocabulary, not a new model;
 - no runtime or package-consumer implication is asserted;
@@ -312,7 +312,7 @@ convergence topology.
 - [`docs/visual-payload-architecture-v1.md`](visual-payload-architecture-v1.md) — predecessor (preserved as evidence)
 - [`docs/layered-reference-and-discretion-architecture-v1.md`](layered-reference-and-discretion-architecture-v1.md) — the function-axis companion
 - [`docs/normative-force-and-durable-layer-pressure-v1.md`](normative-force-and-durable-layer-pressure-v1.md) — the six-kind normative-force vocabulary
-- [`docs/creative-discretion-doctrine-v1.md`](creative-discretion-doctrine-v1.md) — the bounded-generativity topology / creative-discretion doctrine; AP as a worked instance of the method-level `bounded generativity` primitive
+- [`docs/creative-discretion-doctrine-v1.md`](creative-discretion-doctrine-v1.md) — the bounded-generativity topology / creative-discretion doctrine; **pipeline** as a worked instance of the method-level `bounded generativity` primitive
 - [`docs/structured-ia-model-v2.md`](structured-ia-model-v2.md) and [`docs/architecture.md`](architecture.md) — the Axis-B scope spine this artifact preserves
 - [`docs/foundational-premises-v1.md`](foundational-premises-v1.md) — references, product truth, and output are different objects
 - [`docs/layer-disambiguation-note-v1.md`](layer-disambiguation-note-v1.md) — the project's four uses of "layer"

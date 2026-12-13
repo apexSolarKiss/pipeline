@@ -1,6 +1,10 @@
-![asset-pipeline-ASK banner](asset-pipeline-ASK-banner.jpg)
+![A circuit-board pipe on a lavender gradient](docs/assets/pipeline/share.png)
 
-# asset-pipeline-ASK
+# Ceci n’est pas une pipeline
+
+[**pipeline**](https://pipeline.a-s-k.studio/) // An architecture for creative intent
+
+Previously published as AP-ASK.
 
 ## What this is
 

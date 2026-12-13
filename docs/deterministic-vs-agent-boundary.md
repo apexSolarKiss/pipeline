@@ -29,7 +29,7 @@ Choosing the repair, replaying its assembly and judging its quality are differen
 
 ## Delegated production judgment
 
-AP can carry a delegation conferred by an authorized role. Encoding the mandate does not create it, and reading an adopted brand synthesis does not grant every decision right.
+**pipeline** can carry a delegation conferred by an authorized role. Encoding the mandate does not create it, and reading an adopted brand synthesis does not grant every decision right.
 
 The [creative-discretion doctrine](creative-discretion-doctrine-v1.md#why-the-distinctions-are-load-bearing) owns the test: an authorized human or computational decision-maker evaluates admissible alternatives against the governing standard and binds within scope.
 

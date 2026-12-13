@@ -3,12 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>asset-pipeline-ASK — Information architecture — state (interactive)</title>
-<meta name="description" content="Interactive IA state surface for asset-pipeline-ASK: architectural surfaces, seams, and open questions colored by state (ASK Spectral State). Repo prose is source truth.">
+<title>Ceci n’est pas une pipeline // Information architecture — state (interactive)</title>
+<meta name="description" content="Interactive IA state surface for pipeline: architectural surfaces, seams, and open questions colored by state (ASK Spectral State). Repo prose is source truth.">
 <meta name="generator" content="conforms to apexSolarKiss/design-system-ASK Tier 1 + Tier 2 by reference; consumes ASK Spectral State by reference">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://pipeline.a-s-k.studio/diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html">
+<meta property="og:site_name" content="Ceci n’est pas une pipeline">
+<meta property="og:title" content="Ceci n’est pas une pipeline // Information architecture — state (interactive)">
+<meta property="og:description" content="Interactive IA state surface for pipeline: architectural surfaces, seams, and open questions colored by state (ASK Spectral State). Repo prose is source truth.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pipeline.a-s-k.studio/diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html">
+<meta property="og:image" content="https://pipeline.a-s-k.studio/assets/pipeline/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A circuit-board pipe above the words Ceci n’est pas une pipeline.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ceci n’est pas une pipeline // Information architecture — state (interactive)">
+<meta name="twitter:description" content="Interactive IA state surface for pipeline: architectural surfaces, seams, and open questions colored by state (ASK Spectral State). Repo prose is source truth.">
+<meta name="twitter:image" content="https://pipeline.a-s-k.studio/assets/pipeline/share.png">
+<meta name="twitter:image:alt" content="A circuit-board pipe above the words Ceci n’est pas une pipeline.">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/pipeline/icon-16.png">
+<link rel="icon" type="image/png" sizes="16x16" media="(prefers-color-scheme: dark)" href="../../assets/pipeline/icon-16-dark.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/pipeline/icon-32.png">
+<link rel="icon" type="image/png" sizes="32x32" media="(prefers-color-scheme: dark)" href="../../assets/pipeline/icon-32-dark.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../../assets/pipeline/icon-64.png">
+<link rel="icon" type="image/png" sizes="64x64" media="(prefers-color-scheme: dark)" href="../../assets/pipeline/icon-64-dark.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../../assets/pipeline/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/pipeline/apple-touch-icon.png">
 <!-- design-system-ASK foundations — local mirror (no CDN). Load order: core tokens, then Spectral State (opt-in), then AP styling. -->
 <link rel="stylesheet" href="../_dsa-tokens/colors_and_type.css">
 <link rel="stylesheet" href="../_dsa-tokens/spectral-state.css">
@@ -20,12 +41,22 @@
      surface-panel.css loads first, as surface-treatments.css requires. -->
 <link rel="stylesheet" href="../_dsa-surface/surface-panel.css">
 <link rel="stylesheet" href="../_dsa-surface/surface-treatments.css">
+<style>
+/* Keep the identity and revision together, leaving the title a full line.
+   The shared viewer can then measure its canvas at the actual phone width. */
+@media (max-width: 520px) {
+  .bar { flex-wrap: wrap; gap: 6px 8px; }
+  .bar .title-block { flex-basis: 100%; order: 1; }
+  .bar .spacer { display: none; }
+  .bar .stamp { flex: 1 1 90px; }
+}
+</style>
 </head>
 <body>
 
 <div class="shell">
   <div class="bar">
-    <div class="mark">apexSolarKiss<span class="sep">/</span>asset-pipeline-ASK</div>
+    <div class="mark">apexSolarKiss<span class="sep">/</span>pipeline</div>
     <div class="title-block">
       <div class="t">Information architecture — state</div>
       <div class="s">state surface · earned / held / deflated, and where · color encodes state only</div>

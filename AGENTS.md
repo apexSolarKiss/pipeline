@@ -1,6 +1,6 @@
-# AGENTS.md — asset-pipeline-ASK
+# AGENTS.md — pipeline
 
-This repo's `AGENTS.md` is a **resolved carrier**: the shared execution protocol (below, resolved from `control-surface/protocol/AGENTS.shared.md`) + the applicable `advisor-project-surface` profile + the standing upstream-conformance grant + the asset-pipeline-ASK-local delta. The shared block, profile, and grant are machine-maintained — do not hand-edit between the markers.
+This repo's `AGENTS.md` is a **resolved carrier**: the shared execution protocol (below, resolved from `control-surface/protocol/AGENTS.shared.md`) + the applicable `advisor-project-surface` profile + the standing upstream-conformance grant + the pipeline-local delta. The shared block, profile, and grant are machine-maintained — do not hand-edit between the markers.
 
 <!-- BEGIN carrier-metadata -->
 CARRIER_TYPE: resolved-local
@@ -772,17 +772,17 @@ Execution jurisdiction does not transfer artifact ownership. ASK may suspend or 
 <!-- END grant -->
 
 <!-- BEGIN local-delta -->
-## asset-pipeline-ASK-Local
+## pipeline-Local
 
-These rules are the repo-local delta for `asset-pipeline-ASK` (a separately-operated ASK ecology consumer) on top of the resolved carrier above. This repo opts into the standing upstream-conformance grant (installed above). `asset-pipeline-ASK`'s local delta wins for `asset-pipeline-ASK` where an explicit conflict exists.
+These rules are the repo-local delta for `pipeline` (a separately-operated ASK ecology consumer) on top of the resolved carrier above. This repo opts into the standing upstream-conformance grant (installed above). `pipeline`'s local delta wins for `pipeline` where an explicit conflict exists.
 
 ## Operating model (AP layer)
 
-`asset-pipeline-ASK` runs the family's **adversarial-collaboration operating model** — an ASK-apexed advisor–executor topology: ASK is the source-of-intent and authorization apex and the relay across surfaces; a non-writing advisor surface supplies challenge, reconstruction, and verification from outside the execution thread; a repo-attached execution surface plans and performs authorized work under this file, single-writer-per-branch. **Direct execution** — ASK driving the executor without an advisor pass where a separate pass would not materially reduce uncertainty — is a bounded task-level path within this model, not a separate model.
+`pipeline` runs the family's **adversarial-collaboration operating model** — an ASK-apexed advisor–executor topology: ASK is the source-of-intent and authorization apex and the relay across surfaces; a non-writing advisor surface supplies challenge, reconstruction, and verification from outside the execution thread; a repo-attached execution surface plans and performs authorized work under this file, single-writer-per-branch. **Direct execution** — ASK driving the executor without an advisor pass where a separate pass would not materially reduce uncertainty — is a bounded task-level path within this model, not a separate model.
 
 ## Source-of-Truth additions (AP layer)
 
-Beyond the shared §Source-of-Truth Boundaries, `asset-pipeline-ASK` adds two project-truth sources:
+Beyond the shared §Source-of-Truth Boundaries, `pipeline` adds two project-truth sources:
 
 - **Airtable** = live prototype truth when inspected directly.
 - **Direct visual evidence** = image-fidelity truth.
@@ -823,7 +823,7 @@ or infer a different path from historical records.
 
 ## Direct Push to Main (AP layer)
 
-The shared §Direct Push to Main governs the generic narrow-low-risk allowance. For `asset-pipeline-ASK` the branch-plus-PR default carries stronger AP-local force:
+The shared §Direct Push to Main governs the generic narrow-low-risk allowance. For `pipeline` the branch-plus-PR default carries stronger AP-local force:
 
 Branch plus PR is the default for meaningful architecture, ontology, or repo-structure changes.
 

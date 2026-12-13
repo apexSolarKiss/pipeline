@@ -4,6 +4,12 @@
   "buildCommand": "sh ../tools/read/vercel-build.sh",
   "outputDirectory": "../_site",
   "redirects": [
+    {"source": "/diagrams", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/diagrams/", "permanent": false},
+    {"source": "/read", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/read/", "permanent": false},
+    {"source": "/diagrams/asset-pipeline-ASK_architectural-representation-atlas.html", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/diagrams/", "permanent": false},
+    {"source": "/diagrams/asset-pipeline-ASK_architectural-representation-atlas.figure.js", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/diagrams/", "permanent": false},
+    {"source": "/read/source/asset-pipeline-ASK_architectural-representation-atlas.figure.js.html", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/diagrams/", "permanent": false},
+    {"source": "/:path(.*)", "has": [{"type": "host", "value": "^asset-pipeline\\.a-s-k\\.studio$"}], "destination": "https://pipeline.a-s-k.studio/:path", "permanent": false},
     {
       "source": "/diagrams",
       "destination": "/diagrams/",

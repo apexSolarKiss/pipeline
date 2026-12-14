@@ -4,7 +4,7 @@
 
 [**pipeline**](https://pipeline.a-s-k.studio/) // An architecture for creative intent
 
-Previously published as AP-ASK.
+Previously published as >> asset-pipeline-ASK // AP-ASK
 
 ## What this is
 

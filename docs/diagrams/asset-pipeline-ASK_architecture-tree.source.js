@@ -2,7 +2,8 @@
    Source data for the asset-pipeline-ASK architecture tree diagram.
    Renderable by diagrams-engine.js.
 
-   D04 // asset-pipeline-ASK architecture tree // source-v8 // 2026-08-15
+   D04 // pipeline architecture tree // source-v9 // 2026-12-13
+   v9 (2026-12-13): public identity on the root label only. Render held at render-v17.
    v8 (2026-08-15): milestone-16 state-surface refresh. The current-plateau carrier moves
    to milestone 16 (PostgreSQL second target exercised at constructive-instantiation
    depth) while milestone 14 remains the governing architecture posture. Adds the
@@ -31,7 +32,7 @@
 
 window.TREE_D04 = {
   kind: 'root',
-  label: 'asset-pipeline-ASK',
+  label: 'pipeline',
   note: 'information architecture for visual asset production // downstream pressure surface',
   children: [
     {

@@ -24,7 +24,7 @@ window.IA_STATE_SPINE = {
   meta: {
     title: 'Layered IA — state',
     subtitle: 'Axis-independent state surface · what is earned / held / deflated, and where',
-    stamp: { source: 'source-v7', render: 'render-v9', date: '2026-11-25' },
+    stamp: { source: 'source-v8', render: 'render-v9', date: '2026-12-13' },
   },
 
   // Legend / state vocabulary (ASK Spectral State).
@@ -124,7 +124,7 @@ window.IA_STATE_SPINE = {
 
     // ---- external (owned elsewhere / inherited): provenance, not a state ----
     { id: 'x-design-system', group: 'external', label: 'design-system-ASK foundations', state: 'neutral',
-      evidence: 'diagram-tree · diagram-spine-static · ASK Spectral State — inherited from design-system-ASK by reference; AP is the consumer.',
+      evidence: 'diagram-tree · diagram-spine-static · ASK Spectral State — inherited from design-system-ASK by reference; pipeline is the consumer.',
       qualifier: 'Source // External', pointer: 'docs/diagrams/_dsa-tokens/MANIFEST.md' },
   ],
 };

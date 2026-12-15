@@ -168,11 +168,11 @@ They order candidate propositions for validation. They do not confer authority �
 authorized client has adopted them as standing delegated policy, which is itself an authorization
 act and is then locatable as one.
 
-The operator-judgment protocol's Case 2, in which the operator marks a client's articulated brand
-value as performative-or-aspirational and lets asset-library evidence carry, crosses this seam
-without naming which condition applies. Under ranking it is a proposal; under delegated policy it
-is an authorized substitution. The architecture does not currently say which, and the difference
-is what a client would want to know.
+In the original [Case 2](operator-judgment-protocol-sketch-v1.md#case-2--brand-platform-divergence-from-asset-library),
+the operator treated the stated warmth as aspirational and let the asset library override
+the brief without identifying a grant of authority. In the revised example, eight cool images
+out of ten support a proposal. An authorized exception covers only its stated use. A later brief
+inherits a change only where the brand has adopted it or a delegated policy applies.
 
 ## Authority trace is not derivation trace
 
@@ -295,6 +295,6 @@ or a later architecture pass that absorbs authority propagation into the definit
 - [`docs/brand-intake-judgment-trace-dry-run-v1.md`](brand-intake-judgment-trace-dry-run-v1.md) —
   the five derivation-trace dimensions and their scale condition
 - [`docs/operator-judgment-protocol-sketch-v1.md`](operator-judgment-protocol-sketch-v1.md) —
-  Case 2, where the ranking-versus-delegated-authority seam is crossed unnamed
+  Case 2, where the brief still governs while a cooler treatment is under consideration
 - [`docs/brand-intake-acquisition-and-blind-safety-v1.md`](brand-intake-acquisition-and-blind-safety-v1.md)
   — coverage adequacy, which bounds what an authorization can stand on

@@ -79,8 +79,8 @@ For the cleanest layered IA architecture case, see the SKU-driven mode, anchored
 Background article series, in chronological order:
 
 - [From Brand Rules to Creative Discretion](https://atomicspacekitten.substack.com/p/from-brand-rules-to-creative-discretion)
-- [From Normative Structure to Execution](https://atomicspacekitten.substack.com/p/from-normative-structure-to-execution)
-- [The Beautiful Picture is Not the…](https://atomicspacekitten.substack.com/p/the-beautiful-picture-is-not-the)
+- [From Normative Structure to Execution Proof](https://atomicspacekitten.substack.com/p/from-normative-structure-to-execution)
+- [The Beautiful Picture Is Not the Asset](https://atomicspacekitten.substack.com/p/the-beautiful-picture-is-not-the)
 - [The Creative Act of Selection](https://atomicspacekitten.substack.com/p/the-creative-act-of-selection)
 - [From Execution Proof Back to Normative Structure](https://atomicspacekitten.substack.com/p/from-execution-proof-back-to-normative)
 - [Creative Discretion Is Not Creative Intent](https://atomicspacekitten.substack.com/p/creative-discretion-is-not-creative)

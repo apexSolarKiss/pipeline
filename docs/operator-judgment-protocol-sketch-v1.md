@@ -152,12 +152,12 @@ The case: brand platform articulates "we are warm but not sentimental"; asset li
 
 1. **Source condition.** Brand platform document articulates warmth-not-sentimentality; asset library 8 of 10 most recent campaign images skew cool.
 2. **Conflict / sparsity type.** Cross-source divergence — articulation diverges from evidence.
-3. **Fallback-chain position.** `asset_library` carries (visual-as-fidelity-strategy from the apex aesthetic-layering pass).
-4. **Operator inference.** Treat asset library evidence as the operating reality; mark articulated value as performative-or-aspirational; downstream `creative_intent` text reflects the cool register the asset library demonstrates.
+3. **Fallback-chain position.** The `asset_library` carries the most weight as [evidence for a proposal](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority).
+4. **Operator inference.** The operator proposes a cooler treatment for this campaign based on recent work.
 5. **Evidence basis.** 8 of 10 most-recent campaign images skew cool; voice-supporting copy in past campaigns shows minimal warmth markers; brand book voice section is 3 years old.
-6. **Confidence / articulation state.** Divergent; high confidence on operating reality; explicit "asset library evidence supersedes articulated platform" marking.
-7. **Downstream constraint.** `bounded_creative_discretion` encodes cool-leaning visual register; voice text in `creative_intent` reflects asset-library register; capture criteria flag warmth-leaning candidates as off-evidence.
-8. **Later review trigger.** Brand platform updated to resolve the articulated / operational divergence; asset library shifts toward warmer register suggesting brand operating reality is changing.
+6. **Confidence / articulation state.** The evidence for a cool register in recent campaigns is strong, but the brief still calls for warmth without sentimentality.
+7. **Downstream constraint.** The warm brief governs `creative_intent`, `bounded_creative_discretion` and the criteria for choosing images. An authorized exception permits a cooler treatment only for the use it names.
+8. **Later review trigger.** Revisit the proposal if the brand platform changes or the library shifts toward warmer imagery. Only an adopted change or an applicable delegated policy changes what the next brief inherits.
 
 ### Case 3 // Conflicting VIS documents
 

@@ -70,7 +70,7 @@ window.FLOW_DIAGRAM = {
     { id: 'conform', label: 'candidate + set conformance', short: 'conformance',
       detail: { def: 'The realized result is evaluated against the source obligations a second time.', eg: 'faithful to truth? · fits slot? · respects prohibitions? · coheres with set?' } },
     { id: 'select', label: 'selection judgment', short: 'selection',
-      detail: { def: 'The creative-discretion act: choosing among conforming candidates.', not: 'Distinct from governance — selection chooses, governance records.' } },
+      detail: { def: 'At selection, the curator exercises creative discretion to choose among conforming candidates. Approval binds a version to a use. The record preserves the decision.' } },
     { id: 'govern', label: 'governance', short: 'governance',
       detail: { def: 'Artifact governance binds the accepted output to its claim, use, and answerability.', not: 'Distinct from selection — the governance record is its durable trace, not where authorship is created.' } },
     { id: 'asset', label: 'governed asset / accepted output', short: 'governed asset', anchor: true,

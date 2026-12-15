@@ -99,8 +99,8 @@ const pipelineDrawings = {
 <text x="1144" y="412" class="node-note" text-anchor="middle">choose one candidate</text>
 <text x="1144" y="429" class="node-note" text-anchor="middle">aperture closes</text>
 <rect x="1054" y="184" width="180" height="58" class="node-box"></rect>
-<text x="1144" y="207" class="node-label" text-anchor="middle">accept + record</text>
-<text x="1144" y="225" class="node-note" text-anchor="middle">records approved use</text>
+<text x="1144" y="207" class="node-label" text-anchor="middle">approve + record</text>
+<text x="1144" y="225" class="node-note" text-anchor="middle">bind version to use</text>
 <rect x="1306" y="184" width="150" height="58" class="node-box"></rect>
 <text x="1381" y="207" class="node-label" text-anchor="middle">accepted asset</text>
 <text x="1381" y="225" class="node-note" text-anchor="middle">+ decision record</text></g></svg>`
@@ -186,8 +186,8 @@ const pipelineDrawings = {
 <text x="627.6" y="700" class="node-label">Who may decide</text>
 <text x="627.6" y="718" class="node-note">Only those given authority can choose.</text>
 <rect x="613.6" y="734" width="350.4" height="44" class="node-box"></rect>
-<text x="627.6" y="750" class="node-label">Selection + record</text>
-<text x="627.6" y="768" class="node-note">Select the closest fit. Governance records it.</text>
+<text x="627.6" y="750" class="node-label">Selection</text>
+<text x="627.6" y="768" class="node-note">Choose the candidate truest to the brief.</text>
 <text x="399.8" y="818" class="node-label section">/ DELIVERABLES</text>
 <line x1="385.8" y1="831" x2="577.6" y2="831" class="section-rule" stroke-opacity="0.4"></line>
 <rect x="613.6" y="796" width="350.4" height="44" class="node-box"></rect>
@@ -205,8 +205,8 @@ const pipelineDrawings = {
 <text x="627.6" y="974" class="node-label">Approval + override limits</text>
 <text x="627.6" y="992" class="node-note">What needs review and who can override.</text>
 <rect x="613.6" y="1008" width="350.4" height="44" class="node-box"></rect>
-<text x="627.6" y="1024" class="node-label">Acceptance + record</text>
-<text x="627.6" y="1042" class="node-note">Record the approved use and who answers for it.</text>
+<text x="627.6" y="1024" class="node-label">Approval + record</text>
+<text x="627.6" y="1042" class="node-note">Approve a version for a use. Record the decision.</text>
 <rect x="613.6" y="1058" width="350.4" height="44" class="node-box"></rect>
 <text x="627.6" y="1074" class="node-label">Reuse + related images</text>
 <text x="627.6" y="1092" class="node-note">Rules for reuse, variants + consistency.</text></g></svg>`
@@ -285,7 +285,7 @@ const pipelineDrawings = {
 <rect x="-47.736083984375" y="844" width="95.47216796875" height="40" class="node-box" data-id="select"></rect>
 <text x="0" y="864" text-anchor="middle" class="node-label">selection</text>
 <rect x="-68.988037109375" y="934" width="137.97607421875" height="40" class="node-box" data-id="govern"></rect>
-<text x="0" y="954" text-anchor="middle" class="node-label">accept + record</text>
+<text x="0" y="954" text-anchor="middle" class="node-label">approve + record</text>
 <rect x="-71.9345703125" y="1024" width="143.869140625" height="40" class="node-box anchor" data-id="asset"></rect>
 <text x="0" y="1044" text-anchor="middle" class="node-label anchor">accepted asset</text>
 <rect x="-792.469970703125" y="1024" width="139.56298828125" height="40" class="node-box recede" data-id="futureCarrier"></rect>
@@ -364,11 +364,11 @@ const pipelineDrawings = {
   ],
   "select": [
     "selection",
-    "The creative-discretion act: choosing among conforming candidates.",
-    "Distinct from governance — selection chooses, governance records."
+    "At selection, the curator exercises creative discretion to choose among conforming candidates.",
+    "Approval binds a version to a use. The record preserves the decision."
   ],
   "govern": [
-    "accept + record",
+    "approve + record",
     "Artifact governance binds the accepted output to its claim, use, and answerability.",
     "Distinct from selection — the governance record is its durable trace, not where authorship is created."
   ],

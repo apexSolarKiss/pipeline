@@ -44,7 +44,7 @@ The artifact answers four integrated questions:
 3. **What does the integrated set imply about the extraction sequence PR #241 named?**
 4. **What does the integrated set imply for the brand-system layer's structural decision, without resolving it?**
 
-The synthesis is a conceptual integration, not an authorization — and synthesizing source material does not by itself make the reading authoritative: its output is non-authoritative until it preserves source roles and passes post-ingestion validation against the source of intent (or is corrected until it does), at which point it can inherit authority from the source of intent, decision ownership, and explicit binding (per [`creative-discretion-doctrine-v1.md`](creative-discretion-doctrine-v1.md)). It clarifies the integrated intake model the six-category set implies; it does not promote schema, modify the structured IA model v1, edit the architecture front door, or authorize any operational test. Per ASK direction and per the workflow rule that synthesis attempts must pressure against concrete examples without becoming planning artifacts, the artifact pressures the model against the four worked-example modes lightly while honoring the uneven evidence depth across them.
+This synthesis compares inputs. Under the [creative-discretion doctrine](creative-discretion-doctrine-v1.md), preserve each source’s assigned role. A faithful restatement retains an existing instruction’s limits. Validation can confirm what the material means. A new inference needs [adoption or a decision within delegated authority](brand-ingestion-authority-propagation-and-binding-v1.md#two-paths-not-one) before it governs. This paper exercise compares the four worked modes at their respective evidence depths. It changes no schema, structured IA model or architecture overview and authorizes no operational test.
 
 ## Six-Category Comparison Matrix
 
@@ -57,7 +57,7 @@ The six categories compared along six functional dimensions. Cell content is dra
 | **Photography / image style guide** | Articulated image conventions — how the brand photographs its subject | Articulation (visual conventions in prose with reference imagery attached) | Directive (how to photograph) + constraint (bounded conventions) | Packet (`bounded_creative_discretion`; `creative_intent`) + slot (`slot_prompt`) + curation seam (capture criteria) | Largely prose-carried; reference imagery surfaces via `reference_assets` when articulated guide includes it | Prose articulation diverges from asset library demonstration (visual-as-fidelity-strategy invoked); sparse articulation when implicit conventions live in library only |
 | **Asset library** | Demonstrated visual evidence — the brand's conventions in operation | Evidence (visual evidence; metadata) | Reference (visually anchors interpretation) + descriptive (what the brand has approved) + governance (approval-state metadata when present) | Brand-system (collective gestalt) + packet (reference linkage) + slot (lookup chain) + product-truth (per-SKU `product_image`) | The input category most directly served by existing structural carriers (`reference_assets`; lookup chain; `asset_attachment`) | Sparse library limits visual-as-fidelity-strategy (forces prose-only fallback per collection-mode evidence); library divergence under multi-register conditions |
 | **Application guidelines** | Operationalization rules — how the brand applies itself across surfaces | Application (rules layer; forward-looking and prescriptive) | Directive (per-touchpoint rules) + constraint (touchpoint-bounded boundaries) + governance (per-touchpoint approval rules) | Mode-specific + packet (`constraint_rules`) + slot (per-role per-touchpoint adaptations) + curation seam (per-touchpoint judgment criteria) | Prose-carried at packet, slot, and curation seam; aspect-ratio-as-attribute and per-touchpoint approval-rule candidates paper-pressed; cross-channel coherence reasoning operator-continuous | Stated mode-activation diverges from operating reality (past-campaigns evidence reveals this); per-touchpoint constraint origin lost in `slot_prompt` prose |
-| **Past campaigns** | Historical execution validation — backward-looking, demonstrative | Validation (with conditional authority — current / historical / superseded) | Reference (cross-campaign continuity + governed-output continuity) + descriptive (what the brand has done) + judgment (temporal-state classification at intake) | Brand-system (cross-campaign continuity) + mode-specific (campaign-mode heaviest) + governed-asset (continuity reference function — distinctively) | Prose-carried with reference imagery surfacing structurally for elevated past-campaign assets; temporal-state classification entirely operator-continuous | Archive completeness asymmetric (governance trace, negative evidence, outcomes frequently missing); temporal-state classification unmodeled |
+| **Past campaigns** | Historical execution validation — backward-looking, demonstrative | Validation of practice and evidence of any scoped decisions | Reference (cross-campaign continuity + governed-output continuity) + descriptive (what the brand has done) + judgment (temporal-state classification at intake) | Brand-system (cross-campaign continuity) + mode-specific (campaign-mode heaviest) + governed-asset (continuity reference function — distinctively) | Prose-carried with reference imagery surfacing structurally for elevated past-campaign assets. Temporal-state classification entirely operator-continuous | Archive completeness asymmetric (governance trace, negative evidence, outcomes frequently missing). Temporal-state classification unmodeled |
 
 Three integrated observations the matrix surfaces:
 
@@ -71,17 +71,17 @@ The six categories relate to one another through a vocabulary of nine relations.
 
 ### Relation vocabulary
 
-- **Validates.** Category A's content cross-checks Category B's content; where they align, B's content is operationally confirmed; where they diverge, the validator surfaces an integrity question (typically resolved per visual-as-fidelity-strategy or per temporal-state classification).
-- **Contradicts.** Category A's content disagrees with Category B's content. Resolution depends on the architecture's fallback chain — typically asset library carries against prose articulation; newer carries against older; current carries against superseded.
-- **Supersedes.** Category A's content replaces Category B's content as operational authority — the older content retains continuity-reference value but loses operational authority.
-- **Operationalizes.** Category A takes Category B's content and converts it into operational rules — Category A is downstream of Category B in the operational chain; without A, B's content lacks per-surface specificity.
+- **Validates.** One source corroborates a claim about another. Agreement strengthens the evidence. Check separately who authorized the instruction and where it applies.
+- **Contradicts.** Sources disagree about the same choice. Use the [fallback order](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority) to investigate. Apply the governing direction or refer a conflict that exceeds the available delegation.
+- **Supersedes.** An authorized decision replaces a requirement within a stated scope and effective period. The earlier requirement can remain in force elsewhere. Preserve both decisions and their history.
+- **Operationalizes.** Category A expresses a requirement from B for a particular use. Carry the rule through faithfully. A new constraint or exception requires authority for that change.
 - **Demonstrates.** Category A shows what Category B articulates — visual evidence demonstrating articulated convention; historical execution demonstrating stated guideline; library imagery demonstrating brand platform stance.
 - **Abstracts.** Category A is the abstraction layer above Category B — Category A names what Category B executes; Category A's content shapes interpretation of B's evidence.
 - **Constrains.** Category A bounds Category B's operational space — A names what B's content must respect; B operates within A's boundaries.
-- **Inherits.** Category A's content extends Category B's content downstream — A applies B's rules in a more specific context; A's content presumes B's content as upstream baseline.
+- **Inherits.** Category A applies an authorized rule from B within the scope, time and limits of the original decision. A more specific application can leave the rule itself unchanged.
 - **Defers.** Category A does not answer the question Category B addresses — A leaves the territory to B; intake should not look to A for content B is responsible for.
 
-The vocabulary is descriptive, not prescriptive. Real intake encounters relations in combination — past campaigns simultaneously *validate* application guidelines, *contradict* parts of brand platform, and *supersede* outdated photography style guide rules in one archive.
+These relations can occur together. A campaign archive can *validate* a channel convention, *contradict* a statement of voice and document the decision that *supersedes* a lighting rule.
 
 ### Named relations across the six categories
 
@@ -90,14 +90,14 @@ Selected relations the synthesis earns from the deepenings. Not exhaustive; the 
 **Asset library and photography style guide.**
 
 - Asset library *validates* photography style guide articulated conventions where execution matches articulation.
-- Asset library *contradicts* photography style guide where execution diverges from articulation; per visual-as-fidelity-strategy, asset library carries (the photography deepening's load-bearing fallback closed by the asset-library deepening).
+- The library *contradicts* the photography guide where execution diverges from written direction. Compare the reference roles and the decisions behind the images before proposing a change.
 - Asset library *demonstrates* photography style guide conventions; photography style guide *abstracts* asset library demonstration. The pair is bidirectional — each side names what the other carries.
-- Photography style guide *fails to answer* the question of conventions implicit in the library but never articulated. Where the brand operates by sustained pattern without writing it down, asset library carries the convention; photography style guide is silent.
+- The guide *fails to answer* which unstated conventions govern. Repeated practice can identify a question to take to the person authorized to set the standard.
 
 **Asset library and brand platform.**
 
 - Asset library *demonstrates* brand platform stance (visual evidence shows how the brand has operated against its stated values).
-- Asset library *contradicts* brand platform when articulated values diverge from demonstrated behavior; per visual-as-fidelity-strategy, demonstrated behavior carries.
+- The library *contradicts* the brand platform when practice differs from stated values. Retain the governing instruction while investigating the difference.
 - Brand platform *abstracts* what asset library demonstrates at the values / voice / stance level — without brand platform articulation, library posture must be inferred interpretively.
 - Brand platform *fails to answer* the operational question of which library segments are current vs historical; the library carries its own temporal context.
 
@@ -142,8 +142,8 @@ Selected relations the synthesis earns from the deepenings. Not exhaustive; the 
 **Brand platform and past campaigns.**
 
 - Past campaigns *demonstrate* brand platform stance in execution across multiple campaign worlds.
-- Past campaigns *contradict* brand platform when accumulated execution diverges from stated values / voice — typically a sign that brand platform articulation is performative or stale.
-- Past campaigns *supersede* brand platform articulation when articulation is older than recent campaign work and the executed work demonstrates a more current operating posture.
+- Past campaigns may *contradict* the stated voice or values. Check whether the brand authorized an exception, changed direction or departed from its own brief.
+- A campaign record can identify the decision that *supersedes* a platform instruction. The date and appearance of the campaign alone cannot establish that change.
 - Brand platform *abstracts* what past campaigns demonstrate.
 
 **VIS and photography style guide.**
@@ -161,32 +161,32 @@ Selected relations the synthesis earns from the deepenings. Not exhaustive; the 
 **VIS and past campaigns.**
 
 - Past campaigns *demonstrate* VIS constants applied at campaign scale.
-- Past campaigns *contradict* VIS when campaigns bent or extended constants (one-off color extensions; typography hierarchy bends for editorial reasons); resolution depends on whether the bend was sanctioned or off-policy.
+- Past campaigns may *contradict* the visual identity system by extending a palette or changing a type hierarchy. Check the scope of any exception before reusing it. A grant for one campaign can end there.
 - Past campaigns *validate* VIS constants when sustained execution across campaigns matches articulated constants.
 
 **Photography style guide and application guidelines.**
 
 - Photography style guide and application guidelines *overlap* at the per-channel / per-touchpoint image-treatment intersection.
 - Application guidelines *operationalize* photography style guide channel adaptations into per-touchpoint operational rules.
-- The two *contradict* when photography style guide channel adaptations and application guidelines per-channel rules articulate different rules for the same touchpoint; typically application guidelines carries at the touchpoint-constraint layer (aspect ratios; copy-overlay tolerance) while photography style guide carries at the photographic-treatment layer (lighting; composition).
+- Check what each guide governs. A channel rule for aspect ratio and a photography rule for lighting can both apply. If the guides *contradict* each other on the same choice, follow an authorized priority rule or refer the conflict to the decision owner when it exceeds the delegation.
 
 **Photography style guide and past campaigns.**
 
 - Past campaigns *demonstrate* photography style guide conventions at campaign scale.
-- Past campaigns *contradict* photography style guide when campaign-world pressure bent conventions; resolution depends on whether the bend was sanctioned (campaign-world expression) or drift (uncontrolled deviation).
+- Past campaigns may *contradict* the photography guide. Distinguish a permitted treatment for one campaign from an adopted change to future work and from an unexplained departure.
 - Past campaigns *validate* photography style guide when sustained execution across campaigns matches articulated conventions.
 
 **Application guidelines and past campaigns.**
 
 - Past campaigns *validate* stated mode-activation in application guidelines (do past campaigns actually exist for the modes application guidelines name?).
 - Past campaigns *contradict* application guidelines when stated touchpoint set diverges from cross-campaign touchpoint inventory.
-- Past campaigns *supersede* application guidelines when stated rules predate significant operating-reality shifts the campaigns evidence.
+- A campaign can document a decision that *supersedes* an application guideline. Changed practice alone calls for review. Verify the use, effective period and restrictions before extending the change to another touchpoint.
 - Application guidelines *fail to answer* historical-pattern questions; defer to past campaigns.
 
 ### Three integrated observations the relationship model surfaces
 
-- **Asset library and past campaigns are the two evidence-shaped categories; the other four are articulation-shaped or application-shaped.** Every articulation-shaped category (brand platform; VIS; photography style guide) is validated, contradicted, or superseded by one or both evidence categories. Application guidelines occupies a middle position — it is forward-looking and prescriptive (articulation-shaped) but operationalizes the articulation-shaped content into per-surface form, and past-campaigns evidence validates whether its operationalization matches operating reality. The architecture's load-bearing fallback (visual-as-fidelity-strategy) is the asset-library-carries side of this evidence-vs-articulation pattern; past-campaigns content adds a temporal-conditional version (current-execution-carries; superseded-execution becomes continuity reference).
-- **Brand platform abstracts and defers; past campaigns demonstrate and supersede.** The two categories sit at opposite ends of the evidence-vs-articulation axis. Every other category sits between them: VIS, photography style guide, asset library, and application guidelines each mediate between brand platform's propositional content and past campaigns' executed evidence. The synthesis surfaces that the six-category set is not flat — it has an evidence-vs-articulation poles structure with three categories along each axis (brand platform → VIS → photography style guide on the articulation axis; asset library → past campaigns → application guidelines as application-evidence-validation triad on the operational axis).
+- **The library and past campaigns show practice.** Compare that evidence with the platform, visual identity system and photography guide. Application guidelines translate direction into requirements for particular uses. Campaign records may show where those requirements worked or where they need review.
+- **The platform states intent and campaigns demonstrate execution.** The visual identity system and photography guide translate that intent into conventions. The library and application guidelines connect those conventions to the work. Only an authorized decision can displace an existing rule.
 - **The "fails to answer" relation is symmetric between every category pair and is the architecture's clearest signal of category boundaries.** Each category fails to answer questions that fall in another category's territory; intake should not look to a category for content outside its functional role. The negative-shape of the relation model — what each category does *not* carry — is as architecturally load-bearing as what each does carry.
 
 ## Extraction-Sequence Pressure
@@ -199,16 +199,16 @@ Yes, at default. The architecture's structural-carrier distribution still concen
 
 ### When does validation need to move earlier?
 
-In two named conditions where Stage 5 // Validation (past campaigns) is more operationally credible than Stages 2 // Articulated Conventions and 3 // Abstraction:
+Read Stage 5 campaign evidence earlier in two situations.
 
-- **Stale-articulation case.** When articulated input categories (brand platform; VIS; photography style guide) predate significant operating-reality shifts that past-campaigns evidence reveals, Stage 5 should be read against Stages 2–3 *before* downstream stages absorb the stated content. Otherwise the downstream IA absorbs articulation that does not reflect current operating reality. The architecture's existing fallback (current carries over older; visual-as-fidelity-strategy) still applies; the sequence-level adjustment is *when* validation pressure surfaces, not *what* resolution rule applies.
-- **More-operationally-credible-than-current-docs case.** When the articulated input categories are sparse, outdated, or contradictory and the past-campaigns archive is rich and coherent, Stage 5 becomes the architecture's primary source rather than its validation surface. The operator may use Stage 5 evidence to backfill what Stages 1–4 should articulate. The sequence becomes Stage 5 first, then Stages 1–4 derived against Stage 5 evidence, then Stage 6 // Defaults and Stage 7 // Inference/Authorship.
+- **Potentially outdated guidance.** If recent campaigns differ substantially from Stages 2–3, compare them before carrying disputed content downstream. Check whether an authorized change explains the difference.
+- **Sparse or conflicting guidance.** If the archive is rich and coherent, consult Stage 5 first. Use it to propose missing content for Stages 1–4, then consider defaults at Stage 6 and inference or authorship at Stage 7. Keep proposed additions distinct from requirements.
 
-In both conditions, the sequence is not strictly linear; Stage 5 functions as a conditional jump-point.
+This changes when evidence is examined. The same authority test applies in either order.
 
-### When do past campaigns outrank current articulation?
+### When do past campaigns warrant review of current direction?
 
-Per the past-campaigns deepening: when temporal-state classification places past campaigns as *current operating reality* and articulated content as *historical / superseded / performative*. The visual-as-fidelity-strategy precedent (asset library carries when prose contradicts) generalizes to a temporal-conditional version (current execution carries when older articulation contradicts). The architecture's existing fallback chain accommodates this; the synthesis surfaces that the relation is not just visual-as-fidelity-strategy but a broader execution-as-fidelity-strategy that past-campaigns evidence extends.
+A pattern across recent campaigns may indicate that the written direction is out of date. Locate the decision, its effective period and the uses it covered. Keep the current direction where it still applies. If the evidence supports a wider change, propose it to whoever can adopt it.
 
 ### When does application logic mediate between evidence and abstraction?
 
@@ -216,14 +216,14 @@ Per the application-guidelines deepening: application guidelines occupy Stage 4 
 
 ### Where does operator-authored content become unavoidable?
 
-PR #241 named operator-authored content as architecturally distinct from inferred-not-stated. The synthesis surfaces that operator-authored content becomes unavoidable in two conditions:
+PR #241 distinguished operator-authored content from inferences based on evidence. Two situations can call for operator-authored proposals. To make either proposal binding, identify its adoption or the decision made within a delegation covering that choice.
 
-- **Thin-across-multiple-categories case.** When the brand has thin evidence (sparse asset library; sparse past campaigns) *and* thin articulation (sparse brand platform; sparse VIS; sparse photography style guide; sparse application guidelines), Stage 7 // Inference/Authorship runs against insufficient input from every prior stage. The operator authors brand-system content from scratch using worked-example defaults plus systemic patterns plus interpretive judgment.
-- **New-touchpoint case.** When the brand operates an established system at a touchpoint application guidelines do not name and no past-campaigns evidence covers, intake produces operator-authored content for the new touchpoint even when other intake stages are well-populated. Stage 7 becomes a per-touchpoint back-stop, not only a final-stage fallback.
+- **Thin inputs.** When evidence and written guidance are both sparse, Stage 7 can offer an initial proposal based on examples and operator judgment. Record the gaps and the rationale.
+- **New touchpoint.** If guidelines and campaigns say nothing about a new use, propose a treatment for that use. Existing acceptance for another purpose cannot authorize it.
 
 ### Refinement, not replacement
 
-The synthesis refines PR #241's sequence rather than replacing it. The sequence's default direction holds; the conditional jump-points (validation-first under stale or operationally-superior past-campaigns evidence) and the back-stop pattern (Stage 7 as per-condition back-stop, not only end-stage fallback) are *behaviors within the sequence* the deepenings now make explicit. The architecture's intake graph is the seven-stage sequence with conditional ordering and back-feedback edges; PR #241's linear ordering is the default traversal direction within the graph.
+The seven stages retain their default order. Campaign evidence can prompt an earlier comparison, and Stage 7 can address a gap at a particular touchpoint. These changes in reading order leave decision rights in place.
 
 ## Brand-System Structural-Decision Pressure
 
@@ -302,7 +302,7 @@ What the synthesis clarifies at this evidence depth:
 - **The six categories carry six distinct functional roles.** Brand platform (abstraction); VIS (formal system / constants); photography style guide (articulated image conventions); asset library (demonstrated visual evidence); application guidelines (operationalization rules); past campaigns (historical execution validation). The four-bucket classification (evidence / articulation / application / validation) maps to six categories with one-bucket-each at the function level.
 - **The six categories form an evidence-vs-articulation poles structure.** Brand platform sits at the abstraction pole; past campaigns sit at the execution pole. VIS, photography style guide, asset library, and application guidelines mediate. The "fails to answer" relation is symmetric and is the architecture's clearest signal of category boundaries — each category has territory the others should not occupy.
 - **The cross-category relationship vocabulary (nine relations: validates / contradicts / supersedes / operationalizes / demonstrates / abstracts / constrains / inherits / defers / fails-to-answer) is articulable across the six-category set.** Real intake encounters multi-relation pairs; the relation model surfaces the integrated intake graph the deepenings imply.
-- **PR #241's seven-stage extraction sequence holds at default with conditional jump-points and back-feedback edges.** Stage 5 // Validation conditionally moves earlier under stale-articulation and more-operationally-credible-than-current-docs cases. Stage 7 // Inference/Authorship operates as a per-condition back-stop, not only a final-stage fallback. The sequence is a graph with default direction, not a strict linear order.
+- **PR #241’s seven stages keep their default order.** Stage 5 may move earlier to check dated or incomplete guidance. Stage 7 can supply proposals at individual points of need. The sequence allows revisiting earlier work.
 - **The brand-system layer's structural decision is sharper than PR #241's three-zone hybrid implication.** The synthesis surfaces a five-or-six-zone implication if hybrid is the surviving shape (stable brand-wide constants + approved references; prose / operator-mediated translation; per-touchpoint and per-mode constraint structural representation; governed-output continuity reference elevation; temporal-state trace dimension; intake-time judgment trace zone). No single shape carries all zones cleanly.
 - **Asset library is the input category most over-served by existing structural carriers; the other five categories are under-served relative to their content volume.** The asymmetry is structural-fit, not content-volume. This concretizes Apex Named Limitation #1 from a fifth angle.
 - **Force-type distribution per PR #239's six-kind vocabulary maps to the six-category set unevenly.** Reference-force concentrates in asset library + past campaigns; directive-force is broadly distributed; constraint-force concentrates in VIS + photography style guide + application guidelines; governance-force concentrates in asset library metadata + application guidelines + past-campaigns trace; judgment-force concentrates at intake-time conflict-resolution moments. The vocabulary survives the cross-category pressure.

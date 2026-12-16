@@ -100,11 +100,11 @@ asset_library
 → inferred_not_stated
 ```
 
-Position within the chain is itself protocol-load-bearing: when the operator falls back from asset library to inferred-not-stated, the inference's epistemic register changes meaningfully. The chain encodes order; the protocol step references position.
+The chain orders evidence for investigation. Its order can settle a conflict only where the brand has [adopted that priority as policy](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority) for this choice.
 
 ### Operator inference
 
-What the operator decides. The decision content; not the justification.
+What the operator proposes from the evidence, or decides under an applicable delegation. State which occurred.
 
 ### Evidence basis
 
@@ -116,18 +116,18 @@ How certain the inference is, and how it should be marked downstream. Categories
 
 - **stated** — explicit in upstream source
 - **inferred-not-stated** — derived from evidence with reasoning
-- **operator-default** — no upstream guidance; standing default applied
-- **contested** — evidence is divergent; resolution chosen but uncertain
+- **operator-default** — a proposed fallback where upstream guidance is missing, or an existing default applied under a stated rule
+- **contested** — evidence diverges, with the disputed choice identified separately from any decision
 
 This step overlaps conceptually with the structured IA model's `inferred_not_stated` marker but extends it: confidence is more than binary stated-vs-inferred, and the architecture currently has no consistent shape for the gradient.
 
 ### Downstream constraint
 
-What the inference becomes when applied. References the downstream IA layer carrier (`constraint_rules` text; `bounded_creative_discretion` text; `slot_prompt` text; curation criteria) and the resolved content the carrier holds. The downstream constraint is where the protocol's translation work becomes operationally consumable.
+A [faithfully transmitted instruction](brand-ingestion-authority-propagation-and-binding-v1.md#two-paths-not-one) keeps its existing authority and limits. For a new inference, validate the evidence and confirm the meaning. Identify the act that adopted it or the delegation under which the choice was made, including scope and duration. Until then, keep it as a proposal. Only authorized requirements govern `constraint_rules`, `bounded_creative_discretion`, `slot_prompt` and selection criteria. Confidence alone cannot supply the missing decision.
 
 ### Later review trigger
 
-When this inference should be revisited. Common triggers: upstream source articulation update; asset library refresh; cross-mode operationalization that pressures the inference; brand-level update; mode-specific pressure that reveals the inference doesn't generalize. The trigger is itself protocol-load-bearing — without it, inferences silently calcify into apparent doctrine even when their evidence basis has shifted.
+Revisit the inference when the decision owner adopts or rejects it, the source changes, new evidence challenges it or another use falls outside its scope. Keep the outcome and any limits with the decision. An expired exception cannot establish a new default.
 
 ## Anchored Cases
 
@@ -139,12 +139,12 @@ The case: brand provides VIS document with logo specs + 3-color palette; typogra
 
 1. **Source condition.** Brand-provided VIS document covering logo + 3-color palette; typography and grid components absent at intake.
 2. **Conflict / sparsity type.** Sparsity — VIS components absent.
-3. **Fallback-chain position.** `asset_library` (most authoritative when VIS articulation is sparse); `photography_style_guide` may carry adjacent typography conventions if articulated.
-4. **Operator inference.** Extract dominant typography pattern from asset library (e.g., serif headline, sans-serif body); treat extracted patterns as VIS-typography-as-derived; defer grid system to layout-time application.
+3. **Fallback-chain position.** Check the `asset_library` for repeated practice and the `photography_style_guide` for any stated convention.
+4. **Operator inference.** Propose serif headlines with sans-serif body text. The missing grid specification remains an open question.
 5. **Evidence basis.** Asset library segment of 12 most-recent campaign assets showing consistent typography pairing; photography style guide doesn't articulate typography.
 6. **Confidence / articulation state.** Inferred-not-stated; high confidence (consistency across 12 assets); explicit "derived from asset library" marking.
-7. **Downstream constraint.** `constraint_rules` text encoding "headline: serif; body: sans-serif; pairing per asset library convention"; `bounded_creative_discretion` text reserving operator latitude on grid until campaign-mode application.
-8. **Later review trigger.** Brand provides typography articulation; asset library refresh introduces inconsistency that breaks the inferred pattern.
+7. **Downstream constraint.** A designer authorized to choose type for this layout may use the pairing here. To enter it in `constraint_rules` for future work, identify an adoption by a brand lead empowered to set type standards or an applicable delegated policy. Repeated examples and model sampling cannot adopt the convention. Silence on the grid grants no layout discretion.
+8. **Later review trigger.** Record adoption or rejection and its scope. Revisit the proposal if the brand supplies a type standard or new work challenges the pairing.
 
 ### Case 2 // Brand platform divergence from asset library
 
@@ -165,12 +165,12 @@ The case: brand has three VIS documents — brand book v3 (2023), digital design
 
 1. **Source condition.** Three VIS documents with overlapping scopes and divergent rules; specifically — typography divergence between brand book v3 and digital design system; color palette extension in packaging guide.
 2. **Conflict / sparsity type.** Intra-source conflict — multiple authoritative documents from the same brand disagree.
-3. **Fallback-chain position.** Most-recent + most-scope-specific articulation typically carries; specific-scope documents (digital design system; packaging guide) carry within their specific scope; brand book v3 carries as default outside specific scopes.
-4. **Operator inference.** Digital design system carries for digital-output packets; packaging guide carries for print packaging packets; brand book v3 carries as default for general-purpose packets; resolution is scope-specific rather than uniform.
+3. **Fallback-chain position.** Use scope and recency to identify the provisions to compare. Check each document’s approval, effective period, exceptions and relationship to the others.
+4. **Operator inference.** The digital system may govern digital typography and the packaging guide may extend the palette for print packaging. Check the authority for each claim and where the brand book remains in force.
 5. **Evidence basis.** Document recency (digital design system 2025; packaging guide 2024; brand book v3 2023); document scope statements; brand-team authority signals (digital design system signed off by VP Design 2025-Q1).
-6. **Confidence / articulation state.** Medium confidence; depends on output medium of the specific packet; explicit "scope-resolved per document authority" marking.
-7. **Downstream constraint.** `constraint_rules` text references the document-of-authority for the specific packet's output medium; cross-medium packets may carry both and resolve at slot level.
-8. **Later review trigger.** Brand consolidates documents into a single authoritative VIS; new document supersedes one of the three; cross-document authority conflict surfaces (e.g., digital design system updated mid-year contradicts packaging guide).
+6. **Confidence / articulation state.** Apply compatible instructions together. Mark only an unresolved conflict as contested. Evidence of digital sign-off alone says nothing about packaging.
+7. **Downstream constraint.** Use the authorized digital rule on digital outputs and the authorized packaging rule on packaging. Apply the brand book elsewhere within its scope. If two rules still conflict, refer the disputed choice to the decision owner unless a delegation covers it. Enter only the resolved instruction and its limits in `constraint_rules` for the affected slots.
+8. **Later review trigger.** Check the outcome when the decision owner accepts or rejects a proposed resolution, a guide changes or a new output crosses media. A later publication date alone leaves existing authority intact.
 
 The three cases differ in conflict shape — sparsity (Case 1), cross-source divergence (Case 2), intra-source conflict (Case 3) — and exercise the protocol shape against the three most distinct conflict patterns existing repo evidence has surfaced. More cases would document repetition; these three carry the burden.
 

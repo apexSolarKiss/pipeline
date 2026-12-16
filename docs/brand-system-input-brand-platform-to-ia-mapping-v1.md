@@ -90,7 +90,7 @@ Phase 1 named the brand-system layer as currently unmodeled. Visual artifacts to
 
 ### Most likely to be ghostwritten or aspirational
 
-Brand platform documents are often the result of strategic workshops, executive committees, or external agency engagements. The articulated form is itself a downstream representation of underlying intent — and the underlying intent may not be coherent. Intake architecture should expect brand platform articulation to be partial, performative, or aspirational rather than descriptive of the brand's operating reality. The visual-as-fidelity-strategy claim from the apex aesthetic-layering pass extends here: when articulated values diverge from demonstrated behavior (in the asset library or in past campaigns), the demonstrated behavior is the honest read.
+Brand platforms can express ambitions, describe existing practice or leave tradeoffs unresolved. Compare the stated direction with the library and past campaigns. A difference may reflect a deliberate change in direction, a limited exception or a gap between the brief and execution. Establish which instruction is in force before revising it.
 
 ## Mapping to IA Layers
 
@@ -162,37 +162,37 @@ Brand platform content presents distinct conflict patterns from visual input. Si
 
 ### Brand platform vs visual evidence
 
-**Default fallback:** visual evidence carries. The foundational visual-as-fidelity-strategy / prose-as-fallback claim from the apex aesthetic-layering pass extends to this case: when the brand says X about itself and the asset library demonstrates Y, the demonstrated Y is the honest read of what the brand actually IS in operation.
+**Default fallback.** Use visual evidence to assess what the brand has produced. When it conflicts with the platform, [check the authority for the disputed direction](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority) and retain the governing instruction unless an authorized decision changes it.
 
-**Why this fallback:** brand platform articulation is most prone to being aspirational or performative. The asset library is the brand's accumulated operational reality. Where they diverge, operating reality is the truth that downstream work must engage with.
+**Why this fallback.** A brand may be asking for a deliberate departure from its recent work. The most common image in the library cannot answer that question by itself.
 
 ### Brand platform vs past campaign behavior
 
-**Default fallback:** past campaign behavior typically carries. Past campaigns are brand platform in operation; articulated platform may lag operating reality.
+**Default fallback.** Look for decisions behind a past campaign and preserve the scope of any exception. A campaign’s treatment can support a proposal for wider use.
 
-**Why this fallback:** brand platforms get rewritten less frequently than brands launch campaigns. The campaigns reflect what the brand has actually been comfortable doing; the platform may articulate older self-understanding.
+**Why this fallback.** Campaigns may change faster than platform documents. Check whether the brand adopted a new standard or authorized a particular use.
 
 ### Abstract values vs concrete product / category needs
 
-**Default fallback:** concrete needs carry within their scope. A brand value of "we don't use overt narrative" might bend for a category that requires explanatory imagery; specificity wins where it surfaces.
+**Default fallback.** Fit product needs within the governing direction where possible. If explanatory imagery would breach a restriction on overt narrative, propose a category exception. Keep the restriction in force until the departure is authorized.
 
-**Why this fallback:** abstract values are guides, not enforcement rules. Where a concrete category genuinely requires deviation, the deviation is operationally honest; the value is preserved by being held as the default outside the deviating category.
+**Why this fallback.** A category exception covers the category, uses and period it names. Other work keeps the original direction.
 
 ### Voice statements vs actual asset library voice
 
-**Default fallback:** asset library voice carries. Same as the visual-input pair fallback; brand platform articulation of voice is an abstraction; the library demonstrates voice in operation.
+**Default fallback.** Eight cool images out of ten support proposing a cooler treatment. If the brief calls for warmth without sentimentality, keep that direction in the request and selection criteria.
 
-**Why this fallback:** completes the load-bearing relationship the visual-input pair established. The same fallback applies whether the prose articulation is "photography style" or "voice" — articulated abstraction defers to demonstrated behavior.
+**Why this fallback.** A [cooler treatment approved for one use](operator-judgment-protocol-sketch-v1.md#case-2--brand-platform-divergence-from-asset-library) ends with that use. The next campaign inherits warmth unless a broader adoption or applicable delegated policy changes the rule.
 
 ### Missing or generic brand platform language
 
-**Default fallback:** derive from asset library + past campaigns; mark as inferred-not-stated. Brand platform is the most commonly-missing input category — many brands have minimal explicit platform articulation.
+**Default fallback.** Use the asset library and past campaigns to propose a reading marked `inferred-not-stated`. Identify what remains unresolved.
 
-**Why this fallback:** sparse brand platform articulation is common (early-stage brands; long-established brands with implicit posture; brands recently rebranded with platform in flux). Demanding articulation up front would block intake. Inferred-not-stated content from operational evidence is honest about its derivation.
+**Why this fallback.** Intake can proceed with gaps. Confidence in an interpretation and permission to make it a standing instruction are separate questions.
 
 ### Conflicting values or unresolved tradeoffs
 
-**Default fallback:** mark conflict; surface to operator; do not auto-resolve. Brand platforms sometimes contain genuinely conflicting values that require resolution at the packet level when concrete tradeoffs surface ("approachable AND premium"; "innovative AND timeless"; "warm AND restrained").
+**Default fallback.** Identify the concrete tradeoff, such as how to balance warmth and restraint in a particular packet. Apply an existing rule or exercise the discretion granted for that choice. Refer any unresolved decision beyond the grant to the decision owner.
 
 **Why this fallback:** resolved tradeoffs in brand platform are often false resolutions. Operationally, the tradeoff is real and gets adjudicated case-by-case. Surfacing the conflict honestly at intake preserves the real adjudication burden rather than papering over it.
 
@@ -241,11 +241,11 @@ Most. Brand platform content has not been operationally pressured at full-flow d
 
 ## Open Questions
 
-1. **How does intake handle brand platform articulation that is partial, performative, or aspirational?** Brand platform is the most commonly ghostwritten input category. The fallback model defaults to deriving from asset library + past campaigns when articulation is missing or generic. But "missing or generic" is a different shape from "richly articulated but performative." The performative case is harder — the brand has articulation, it just isn't operationally honest. Unprobed.
+1. **How does intake handle brand platform articulation that is partial, performative, or aspirational?** Missing guidance invites a proposal. When an articulated ambition differs from past work, how can intake establish whether the difference is deliberate? Unprobed.
 
 2. **How does the architecture handle brand platform updates over time?** Rebrands, voice refinements, values updates, post-acquisition platform evolution, executive-driven repositioning. Whether intake should re-trigger at the brand-system layer when platform updates, what supersedes vs accumulates, how operating-reality lag is reconciled — all unprobed.
 
-3. **When brand platform conflicts with asset library, which segments of the library carry authority?** Recent campaign work may itself reflect the brand evolving away from older platform articulation. Older library work may reflect prior platform articulation. Defaulting to "library carries" is right at the macro level; at the segment level, *which* library evidence carries is a finer-grained question. Unprobed.
+3. **Which library segments best explain a difference from the brand platform?** Recent and older work can reveal when practice shifted. How can an operator locate the relevant decision and distinguish a scoped exception from a change of standard? Unprobed.
 
 4. **What is the relationship between brand platform's authority / decision posture content and curation `curation_pattern` selection?** Authority content is operational; `curation_pattern` enum captures part of it indirectly. Whether structured representation of authority/decision-posture should become first-class — or whether `curation_pattern` selection plus `curator` field is sufficient — is unprobed at full-flow depth.
 

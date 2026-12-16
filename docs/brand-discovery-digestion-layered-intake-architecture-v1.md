@@ -64,7 +64,7 @@ The six brand-system input categories named in the Phase 2 opening sketch carry 
 ### Photography / image style guide
 
 - **What it contributes.** Articulated conventions for the brand's image production: lighting, composition, camera distance / angle, cropping, background / environment, material and surface treatment, styling / prop logic, model or human-presence rules, post-production / color treatment, channel or touchpoint adaptations. Closest Phase 2 equivalent to the project's core visual-production problem.
-- **What it cannot contribute.** Demonstration of the conventions in operation. Articulated rules carry intent; the asset library carries execution. The visual-as-fidelity-strategy claim from the apex aesthetic-layering pass makes execution the honest read when articulation diverges.
+- **What it cannot contribute.** A guide cannot show how a particular image turned out. Compare it with approved work to check execution. Where the two diverge, establish which instruction applies.
 - **Articulation density at first encounter.** Variable. Some brands have substantial articulated photography guides; many have implicit conventions documented only through the asset library's collective gestalt. When sparse, derivation from the asset library is the standard fallback.
 - **Depth-authority.** [`docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md`](brand-system-input-photography-style-guide-to-ia-mapping-v1.md) — ten-dimension breakdown; mostly prose-carried distribution across packet, slot, and curation-seam layers.
 
@@ -117,9 +117,9 @@ Each stage names what it produces, what it depends on from earlier stages, what 
 
 **Depends on.** Stage 1 evidence (for cross-validation when both prose and library are present); photography style guide content (when articulated).
 
-**Defers when sparse.** When photography style guide is sparse or absent and the asset library is rich, Stage 2 derives conventions from Stage 1 (the cleanest condition surfaced by sparse-articulation pressure condition 2). When both are sparse, Stage 2's content is thin and falls through to later stages.
+**Defers when sparse.** Where the guide is thin, use Stage 1 evidence to propose conventions marked `inferred-not-stated` (sparse-articulation condition 2). Carry gaps forward if both sources are sparse.
 
-**Iterative when.** Stage 5 application-context surfaces brand-platform / asset-library divergence (e.g., articulated values diverge from library register); the operator returns to Stage 2 to reconcile articulated conventions against asset-library demonstration, with asset library carrying per the visual-as-fidelity-strategy claim.
+**Iterative when.** When Stage 5 validation reveals a mismatch between the platform and the library, revisit Stage 2. Check the image’s assigned role, the brief and any applicable exception. Preserve the binding direction unless an authorized decision changes it.
 
 ### Stage 3 // Abstraction
 
@@ -127,9 +127,9 @@ Each stage names what it produces, what it depends on from earlier stages, what 
 
 **Depends on.** Stage 1 evidence (for cross-validation; asset-library register and past-campaigns demonstration validate articulated platform content where they overlap); Stage 2 conventions (which carry brand-platform-derived stance into operational specificity).
 
-**Defers when sparse.** When brand platform is sparse and visual evidence is rich, voice register and visual stance are derivable from Stage 1 + Stage 2 (sparse-articulation condition 1); values, authority / decision posture, and promise are not visually derivable and remain inferred-not-stated or fall through to Stage 6 / Stage 7.
+**Defers when sparse.** Stages 1 and 2 may suggest voice and visual stance (sparse-articulation condition 1). Mark those inferences. Values and promises still need confirmation. Leave decision rights unresolved until a source of authority can be identified.
 
-**Iterative when.** Brand-platform divergence from asset library surfaces during Stage 2 cross-validation (sparse-articulation condition 4's articulated-vs-demonstrated case); the operator returns to Stage 3 to resolve which articulation carries (per the visual-as-fidelity-strategy claim, asset library carries; brand-platform content is then marked as performative-or-aspirational rather than operational).
+**Iterative when.** If Stage 2 exposes a difference between the platform and recent imagery, check whether the work followed an exception, reflects drift or documents an adopted change. The brand may intend the stated direction to depart from its recent practice.
 
 ### Stage 4 // Application
 
@@ -137,57 +137,57 @@ Each stage names what it produces, what it depends on from earlier stages, what 
 
 **Depends on.** Stage 1 evidence (to validate that the brand's application matches its stated touchpoints); Stage 2 conventions (to surface where touchpoint adaptations modulate brand-wide photography conventions); Stage 3 abstraction (to bind application choices to brand-platform authority posture).
 
-**Defers when sparse.** When application guidelines are sparse or absent, the brand's active mode set is derivable from past campaigns (Stage 5) or from inference against Stage 1 asset-library segmentation (some libraries segment by touchpoint, exposing the implicit application set). When all three are sparse, Stage 4 falls through to defaults (Stage 6).
+**Defers when sparse.** Past campaigns or library segments can suggest which touchpoints the brand uses. Check the scope of each authorized use. Where evidence is missing, Stage 6 supplies examples for review.
 
-**Iterative when.** Stage 5 past-campaigns evidence shows the brand operating in a mode that application guidelines do not name; the operator returns to Stage 4 to either expand the brand's application set or mark the past-campaign work as historical-not-continued.
+**Iterative when.** If past campaigns show an application absent from the guidelines, check the decision behind that use. A new use requires authority covering it. Flag an unconfirmed use for review.
 
 ### Stage 5 // Validation
 
-**Produces.** Past-campaigns evidence cross-validates Stages 1–4: does the brand's accumulated execution match its stated brand-system content? Does voice continuity hold across campaigns? Do family-coherence patterns map to Phase 1's worked-example mode-specific layers? Are there campaign-shaped patterns the deepenings have not surfaced? Where validation surfaces evolution (newer campaigns showing the brand moving in a direction the older articulation does not name), the operator marks the older articulation as superseded or flags the divergence.
+**Produces.** Compare past campaigns with Stages 1–4. Check continuity of voice, family coherence and patterns the earlier stages missed. Record any difference between recent work and written guidance. Mark an instruction superseded only when an authorized replacement covers that scope and period.
 
 **Depends on.** Stages 1–4 outputs (validation requires content to validate against).
 
 **Defers when sparse.** When past campaigns are absent (pre-launch brand; new-launch brand without campaign history), Stage 5 cannot validate. The architecture's content for the campaign-world reference function (per PR #239) is then unconfirmed by historical evidence and must rely on Stages 1–4 plus first-execution validation when the brand begins running campaigns.
 
-**Iterative when.** Stage 5 surfaces evolution that contradicts earlier stages (sparse-articulation condition 4's past-vs-current case); the operator returns to whichever earlier stage holds the contradicted content and resolves per the layered fallback chain (current guidelines carry; past campaigns become continuity references whose deviation is noted, not authoritative — except when past-campaign deviation is the intended evolution, in which case the operator re-articulates the guideline).
+**Iterative when.** Revisit the earlier stage that supplied a disputed instruction. A campaign can document an authorized change or support proposing one. Retain the governing instruction while a proposed change is unresolved.
 
 ### Stage 6 // Defaults
 
-**Produces.** Phase 1 worked-example defaults populate IA carriers where Stages 1–5 produced sparse or empty content: HERO / PROFILE / DETAIL slot roles for SKU mode; HERO_GROUP / DETAIL_ADJACENCY for collection mode; per-mode role taxonomies; cleanest-case packet shapes; default curation patterns (per the foundational premise that governance-bearing curation always lives at the seam). The defaults are brand-agnostic systemic-pattern content; they give the IA structural shape without supplying brand-distinctive content.
+**Produces.** Phase 1 examples supply possible starting points where Stages 1–5 leave gaps. Examples include HERO / PROFILE / DETAIL for SKU work, HERO_GROUP / DETAIL_ADJACENCY for collections, packet shapes and curation patterns. Apply a default within the scope of its adoption or an applicable delegation.
 
-**Depends on.** Stages 1–5 outputs (defaults populate where prior stages did not).
+**Depends on.** The gaps identified in Stages 1–5 and any defaults already authorized for this work.
 
 **Defers when sparse.** Defaults are deepest-layer fallback by construction; there is no further deferral.
 
-**Iterative when.** Operator-authored content (Stage 7) replaces a default with brand-distinctive content; the operator marks the replacement and may use the difference as feedback to refine the brand-platform or photography-style-guide articulation upstream (a feedback path back to Stages 2–3 the dry run did not pressure but the architecture allows).
+**Iterative when.** Stage 7 suggests replacing a default. Identify the decision needed to use that proposal here. A change to upstream standards in Stages 2–3 requires authority covering the broader change.
 
 ### Stage 7 // Inference / authorship
 
 **Produces.** Two distinct outputs the predecessors blurred:
 
 - **Inferred-not-stated content.** Operator marks content derived from Stages 1–5 evidence (where evidence existed but articulation did not) as inferred-not-stated. The derivation has an evidence basis; the inference has reasoning; both are reconstructable per the dry run's derivation-basis trace dimension.
-- **Operator-authored content.** Operator marks content created where Stages 1–5 produced no usable evidence *and* the brand-system layer has no articulated content to fall back on (early-stage brands; pre-launch brands; brands in mid-rebrand without consolidated articulation). The operator authors brand-system content from worked-example defaults plus systemic patterns plus interpretive judgment. The authorship has reasoning but no upstream evidence basis to anchor it.
+- **Operator-authored content.** Where Stages 1–5 yield no usable evidence or articulated direction, the operator may propose content from examples and judgment. State its origin and rationale. A proposal can remain open while other work proceeds.
 
 The two outputs are architecturally distinct (see [Fallback Behavior](#fallback-behavior) below). Inferred-not-stated content has a derivation chain back to evidence; operator-authored content does not. Treating them as the same case obscures where the architecture is functioning as digestion of existing brand content versus where it is functioning as authorship of brand content from scratch.
 
-**Digestion is not the model authoring the brand — and its output is non-authoritative until validated.** Ingesting unstructured brand material and synthesizing a brand-system reading does not, *by the act of synthesizing*, make that synthesis an author or transfer the source materials' authority to it (*judgment does not propagate through synthesis*, per [`creative-discretion-doctrine-v1.md`](creative-discretion-doctrine-v1.md)). The synthesized brand model is **non-authoritative until it preserves source roles and passes post-ingestion validation against the source of intent — or is corrected until it does**; that validation / correction loop is what lets it inherit authority. This is exactly why Stage 7 separates inferred-not-stated (evidence-anchored) from operator-authored (no upstream evidence) and keeps both traceable: authority is *earned* through validation and marked operator work under a locatable source of intent, not assumed from the digestion pass.
+**What can govern.** A faithful restatement keeps the source instruction’s authority only within its original meaning, scope, priority, exceptions, permitted use and effective period. Validation checks the reading. For an inference or an operator’s new proposal, check the evidence, confirm the meaning and identify the authorized act that makes it binding, including its scope and duration. A decision within an applicable delegation can do this in one act. Keep the basis for that decision distinct from how the proposal was derived. See [the two paths](brand-ingestion-authority-propagation-and-binding-v1.md#two-paths-not-one) and the [creative-discretion doctrine](creative-discretion-doctrine-v1.md).
 
 **Depends on.** Stages 1–6 outputs (Stage 7 names what those stages did not produce).
 
 **Defers when sparse.** Stage 7 is the final stage; it does not defer further. Its output marks where the architecture has reached the limit of its current carriers.
 
-**Iterative when.** Subsequent operational evidence (a brand running its first campaign cycles; an asset library accumulating from generation work; brand-platform articulation completing later) feeds back into Stages 1–5, and the operator returns to Stage 7 to demote previously-authored or previously-inferred content to its newly-evidenced equivalent.
+**Iterative when.** Later work may support or challenge an earlier proposal. Add that evidence without losing the original basis or changing the decision status on the strength of repetition.
 
 ### Dependencies and deferred items at-a-glance
 
 The sequence is not strictly linear. Each stage depends on outputs from earlier stages but may iterate when later stages surface pressure. The deferred-item pattern is consistent across stages: when a stage's primary input is sparse, the stage produces thin content that subsequent stages compensate for, with Stages 6 and 7 catching what cannot be compensated by evidence- or articulation-based pathways.
 
-The sequence integrates the six-layer fallback chain from the sparse-articulation pressure note rather than replacing it. The fallback chain is the *resolution mechanism within and across stages*; the extraction sequence is the *traversal order across stages*. The two compose:
+The extraction sequence describes when each input enters the work. The [fallback chain](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority) orders evidence for review within or across stages.
 
-- The fallback chain's `asset_library → photography_style_guide → brand_platform → intra_category_recency_specificity → phase_1_worked_example_defaults → inferred_not_stated` ordering describes which input carries when sources conflict at a single layer's content resolution.
+- The order `asset_library → photography_style_guide → brand_platform → intra_category_recency_specificity → phase_1_worked_example_defaults → inferred_not_stated` settles a disputed choice only if an authorized policy gives it that role.
 - The extraction sequence's `evidence → articulated_conventions → abstraction → application → validation → defaults → inference/authorship` ordering describes which intake stage produces which IA content.
 
-A given piece of IA content may pass through both: extracted at one stage's primary phase, validated at another stage, resolved against conflicting sources via the fallback chain, and ultimately marked with its derivation-basis if Stage 7's discipline holds.
+An operator can extract a convention at one stage and check it at another. Keep its source and reasoning traceable alongside the separate decision that authorizes any new requirement.
 
 ## IA Layer Mapping
 
@@ -241,7 +241,7 @@ The mapping does not propose new carriers. It articulates *what intake produces*
 
 **Where it lives.** Transient attachments resolved at the curation seam.
 
-**Intake's job.** Surface the brand's stated tolerance for candidate volume and the brand's stated preference for curator narrowing patterns (single-round vs cross-round; agent-narrowed vs operator-direct) where the brand has articulated such preferences. Most brands have not; defaults to Phase 1 patterns.
+**Intake's job.** Record any stated limits on candidate volume and preferences for who narrows the field, within one round or across rounds. Where guidance is missing, offer Phase 1 patterns as examples. A preference for agent assistance alone grants no screening authority. Keep alternatives in view when an agent merely flags a mismatch or recommends candidates. Advancing or excluding candidates, including limiting what the reviewer sees, requires an [applicable rule or delegation](deterministic-vs-agent-boundary.md#delegated-production-judgment). Identify any narrowing and its basis to the reviewer. Permission to shortlist alone leaves selection and acceptance open.
 
 ### Curation seam
 
@@ -285,7 +285,7 @@ The dry run surfaced *presence-of-inspection trace* as a fifth dimension not cle
 
 Sources within a single input category disagree (e.g., multiple visual identity system documents with overlapping scopes); or sources across input categories disagree (e.g., brand platform values diverge from photography style guide register).
 
-The architecture's response: route through the layered authority chain — most-recent + most-scope-specific articulation typically carries within an input category; visual-as-fidelity-strategy claim resolves cross-category prose-vs-image divergence (asset library carries). The operator-judgment protocol's eight-step shape supports the resolution work.
+Check dates, specificity and examples to locate the conflict. The [operator judgment cases](operator-judgment-protocol-sketch-v1.md#anchored-cases) illustrate when existing direction resolves it. Where it does not, exercise only the discretion granted or refer the disputed choice to the decision owner.
 
 Predecessor depth-authority: sparse-articulation condition 4 (the operationally messiest condition); operator-judgment protocol Case 3 (conflicting VIS documents).
 
@@ -295,7 +295,7 @@ The dry-run's contradiction-resolution trace dimension was not pressured by the 
 
 Articulation is present but bland — values that could describe many brands ("authentic"; "premium"; "approachable"); photography conventions that name common practice without brand-distinctive specificity; asset library that demonstrates broad market norms rather than brand identity. Generic articulation provides little authoring signal beyond "don't violate it."
 
-The architecture's response: derive brand-distinctive content from the most-distinctive available source (typically asset library if it has any distinctive segments; otherwise past campaigns if they exist); mark generic-articulation content as inferred-not-stated against the more-distinctive evidence; let operator authoring layered over the defaults supply brand-distinctive content if no distinctive source exists.
+Use distinctive library or campaign examples to propose a more specific reading. Mark the inference. Where evidence runs out, identify the operator’s own proposals separately.
 
 Predecessor depth-authority: sparse-articulation condition 4's generic-brand-platform case.
 
@@ -305,7 +305,7 @@ The architectural cost of generic articulation is that the IA's value-add become
 
 Sources within a category diverge stylistically rather than logically — different stylistic eras in the asset library; different sub-team work in the same library; photography style guide articulating one era while the most recent campaigns demonstrate another. The case differs from contradiction in that the divergence is real and meaningful (the brand is evolving) rather than a documentation inconsistency.
 
-The architecture's response: operator identifies which register is current and operational; treats older registers as continuity references, not authority; surfaces the divergence as evolution-not-inconsistency.
+Identify the contexts and dates of each register. Check which choices the governing direction authorizes. A newer register may reflect an exception, a new standard or drift. Leave that question open until there is a basis to decide.
 
 Predecessor depth-authority: sparse-articulation condition 4's divergent-library-registers case; operator-judgment protocol Case 2 (brand platform divergence from asset library).
 
@@ -313,11 +313,11 @@ The divergent case sharpens the question of how intake handles brand-system upda
 
 ### Condition 6 // Operator-authored
 
-No brand-system articulation exists *and* no asset library exists *and* no past campaigns exist. Early-stage brands; pre-launch brands; brands in mid-rebrand without consolidated articulation. The architecture has no evidence and no articulation to digest; the operator authors brand-system content from scratch using worked-example defaults plus systemic patterns plus interpretive judgment.
+A brand at launch or during a rebrand may have no usable articulation, library or campaign history. The operator can propose an initial direction from worked examples and judgment.
 
 This case is *architecturally distinct from inferred-not-stated*. Inferred-not-stated content is derived from evidence under sparsity (e.g., voice register inferred from the asset library's convergent tone in sparse-articulation condition 1's brand-platform-sparse case). The inference has an evidence basis even when articulation does not; the architecture's trace dimensions (presence-of-inspection; articulation-state; chain-position; derivation-basis) all apply.
 
-Operator-authored content has no evidence basis. The operator authors *what the brand-system content should be*, drawing on worked-example defaults and interpretive judgment. The authorship has reasoning; the reasoning has no upstream anchor in articulation or evidence.
+Operator-authored content in this case has a rationale but no upstream brand evidence. Mark it as a proposal. An authorized role must decide whether to adopt it, where it applies and for how long.
 
 The predecessors handled operator-authored implicitly. Sparse-articulation condition 5 ("all three sparse") named the case operationally but framed it as "operator authors substantial brand-system content from scratch using systemic patterns" without distinguishing it architecturally from inferred-not-stated. The Phase 2 opening sketch's fallback model treated everything that fell through to the sixth chain position as inferred-not-stated. The dry run's synthetic stack was sparse but had partial articulation in three categories (audience cue in brand platform; logo + two colors in VIS; four product images in asset library); the walk did not pressure operator-authored as a distinct case.
 
@@ -325,7 +325,7 @@ Naming the case architecturally distinct surfaces the operating mode question: t
 
 The trace implication: derivation-basis as a dimension (per the dry run's fourth trace dimension) wants sub-classification as the dry run noted (lifted-verbatim / inferred-from-evidence / worked-example-default / unresolved-marked). The operator-authored case adds a fifth derivation-basis value: *operator-authored*. The fifth value is distinct from worked-example-default in that worked-example-default applies systemic patterns from Phase 1's worked-example evidence (e.g., "use the SKU-driven sketch's hero-slot pattern"); operator-authored applies operator interpretive judgment that extends beyond worked-example patterns into brand-distinctive content the operator originates.
 
-The architectural posture: surface the distinction. Do not propose a structural carrier. The architecture's discipline is to mark operator-authored content honestly so that subsequent operational evidence (the brand actually running campaigns; the asset library accumulating from generation work; brand-platform articulation completing later) can demote previously-authored content to its newly-evidenced equivalent, with the demotion legible. Without the distinction, the demotion is invisible — operator-authored content reads identically to inferred-not-stated content even though their epistemic registers are different.
+Preserve the original authorship when later work supplies supporting evidence. Keep any adoption, rejection or supersession identifiable separately. This distinction requires no new structural carrier.
 
 ## Trace Requirements
 
@@ -355,7 +355,7 @@ Each of the four worked-example modes (per Phase 1) draws on intake output diffe
 
 **Intake's primary load.** Stage 1 (evidence) carries heaviest: the asset library populates `reference_assets` directly; per-SKU `product_image` content is the architecture's primary fidelity strategy. Stage 4 (application) is lightest — SKU-driven mode adds no mode-specific layer between category and packet.
 
-**Mode-specific intake risks.** When the asset library is sparse for the specific product category, the architecture's visual-as-fidelity-strategy is operationally weaker; Stage 7 inferred-not-stated content fills the gap, but per-SKU product-truth must be supplied by the brand directly (no fallback substitutes for it).
+**Mode-specific intake risks.** Sparse category imagery leaves less evidence for judging fidelity. Stage 7 may suggest conventions, but the brand must still supply product truth for the individual SKU.
 
 Evidence depth: full-flow operational at PKT-SKU-007 / 009 / 010.
 

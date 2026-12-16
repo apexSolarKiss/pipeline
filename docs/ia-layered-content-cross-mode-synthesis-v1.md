@@ -66,7 +66,7 @@ Legend:
   — no mode-specific carrier in this column
 ```
 
-The map shows: brand-system and category / product-class are implicit across all four modes; the mode-specific layer is mode-bound (one per mode for B2/B3/B4; absent in B1; B4 has two); packet / slot / curation seam / governed asset are strong shared carriers across all four; candidate generation is the same transient pattern across all four.
+Brand and category are implicit across all four modes. Between category and packet, B1 (SKU) has no intermediate layer, B2 (collection) and B3 (marketing) each have one, and B4 (campaign) has two. Packet, slot, curation seam and governed asset are strong shared carriers. Candidate generation follows the same transient pattern in all four modes.
 
 ## Stable Shared Layers
 
@@ -181,7 +181,7 @@ The matrix below organizes the architecture's content carriers by status across 
 - cross-base operational claims (the Phase 1 campaign D2C Home-Goods base is structurally ready, content-empty; Phase 2 paused)
 - cross-pollination of governed assets across modes (e.g., a campaign hero shot lifted as a marketing-mode brand-voice reference)
 - brand-system carriers under operational pressure (Named Limitation #1)
-- inheritance / override precedence (Named Limitation #2; agent interpretation handles conflicts where layers disagree, not yet operationally pressured)
+- inheritance / override precedence (Named Limitation #2, genuine conflicts between layers untested in these examples)
 - review-context as load-bearing at full-flow depth (campaign cycle 1 rerun showed it for bounded mini-family proof; full-flow generalization untested)
 - arrangement-preservation across independent generations as a generation-tooling reality across all modes
 - generation tuning to address mode-specific drifts (May 3 warmth in SKU; constituent cropping in collection; voice consistency in campaign — the latter two paper-described only)
@@ -190,9 +190,9 @@ The matrix below organizes the architecture's content carriers by status across 
 
 What B1–B4 collectively teach about how content flows across layers:
 
-**Implicit-additive accumulation (Model A) holds where operationally tested.** The apex aesthetic-layering pass introduced two candidate inheritance models: Model A (implicit-additive, conflicts resolved by agent interpretation, no formal precedence) and Model B (layered precedence with explicit override). SKU-driven mode and collection mode operationally exercise Model A — each layer's content is supplied as input, and conflicts are resolved by the agent's interpretation. Marketing and campaign modes are paper-asserted to behave the same way, but operational pressure where layers genuinely disagree has not been applied in any mode. Named Limitation #2 remains.
+**Implicit-additive accumulation (Model A) holds where operationally tested.** In the apex aesthetic-layering pass, Model A proposed that the agent interpret the combined inputs and resolve conflicts without a formal precedence rule. Model B proposed layered precedence with explicit override. In the SKU and collection tests the inputs were compatible. The agent interpreted them together. This synthesis extended Model A to marketing and campaign work on paper. None of these examples tested how to settle a genuine conflict. Named Limitation #2 remains.
 
-**No formal precedence rule earned across any mode.** Where layers carry overlapping or conflicting content (packet-level voice direction vs slot-level voice instruction; packet-level reference vs slot-level reference; packet-level constraint vs slot-level exclusion), the architecture delegates resolution to agent interpretation. Whether this scales beyond the same-base same-category operational evidence available is unknown. The four-mode synthesis sharpens the unknown but does not resolve it.
+**No formal precedence rule earned across any mode.** Packet and slot instructions about voice, references or exclusions can overlap. Interpretation alone gives the agent no authority to settle a conflict. Apply any authorized priority rule that covers the choice. An agent or operator may decide within a delegation covering the remaining dispute. Refer unresolved conflicts beyond that scope to the decision owner. Whether combining inputs this way scales beyond one base and category remains open.
 
 **Cross-packet inheritance is operator-mediated, not structural.** REF-002 reuse across PKT-SKU-009, PKT-SKU-010, PKT-COLL-001, and the campaign-mode operational test was a deliberate operator decision to isolate variables. The architecture treats reference assets as independently linkable; multi-packet linkage is a one-sided link addition, not an inheritance chain. Operator practice carries cross-packet content reuse; the architecture does not enforce or model it.
 

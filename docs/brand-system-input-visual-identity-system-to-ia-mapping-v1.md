@@ -158,19 +158,19 @@ Visual identity system content presents distinct conflict patterns from brand pl
 
 ### Articulated visual identity system vs asset library evidence
 
-**Default fallback:** asset library evidence carries when articulation diverges from operational reality. The foundational visual-as-fidelity-strategy claim from the apex aesthetic-layering pass extends here: when the brand's articulated guidelines say "12pt minimum body type" but the brand's actual published assets use 9pt body type extensively, the demonstrated 9pt is the honest read of the brand's operating reality.
+**Default fallback.** If the governing guide sets a 12 pt minimum for body type, keep that minimum even when many published assets use 9 pt. [Use the discrepancy to request review](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority).
 
-**Why this fallback:** visual identity system articulation can lag operating practice. Brand teams may update articulated guidelines less frequently than they ship work. The asset library is the brand's accumulated decisions; the articulated VIS is its declared intent. Where they diverge, downstream work must engage with operating reality.
+**Why this fallback.** The library shows that 9 pt appeared in production. Check whether a decision authorized an exception for this medium or changed the minimum. In the absence of either, the 12 pt requirement stands.
 
 ### Brand-wide visual identity system vs category-specific deviation
 
-**Default fallback:** category-specific deviation carries within its scope, if explicitly articulated. A brand-wide rule of "primary palette only" might bend for a category that requires additional color (e.g., a brand whose kid's-product line is permitted full secondary palette). If the deviation is articulated, it carries. If unarticulated, the brand-wide rule applies and the deviation is treated as inferred-not-stated when operationally adopted.
+**Default fallback.** If the brand authorizes the secondary palette for its children’s line, apply that exception within its stated limits. Images using those colors can suggest a departure worth checking. Continue to apply the primary palette requirement where no exception covers the work.
 
-**Why this fallback:** brand-wide rules are defaults, not enforcement walls. Where a concrete category genuinely requires deviation and articulation supports it, the deviation is operationally honest.
+**Why this fallback.** The category identifies where to check for a variation. The decision establishes which colors may vary and for what uses.
 
 ### Conflicting visual identity system articulations across documents
 
-**Default fallback:** most-recent articulation typically carries; surface conflict to operator when scope of recency is ambiguous. A brand that has v3 brand guidelines plus a separate digital-product design system plus a packaging-specific brand book may have genuinely divergent rules. The most recent or most-scope-specific articulation typically applies, but resolution may require operator judgment.
+**Default fallback.** Check the authority, scope and effective period of the brand book, digital design system and packaging guide. Apply authorized medium-specific rules where they govern. Recency and specificity guide the search. If scopes still overlap and conflict, resolve the choice under a valid delegation or refer it to the decision owner.
 
 **Why this fallback:** brand systems accumulate documents over time. Resolution is not always derivable from the documents themselves; provenance and authority matter.
 
@@ -182,15 +182,15 @@ Visual identity system content presents distinct conflict patterns from brand pl
 
 ### Sparse visual identity system articulation
 
-**Default fallback:** derive from logo and color (when present); mark broader VIS as inferred-not-stated. A brand with logo + 2 brand colors but no articulated typography or grid is real; intake should accept the sparse case rather than block on it.
+**Default fallback.** Carry forward the logo and colors as authorized. Mark any proposed typography or grid derived from examples as `inferred-not-stated`. Check the [scope of the design choice](operator-judgment-protocol-sketch-v1.md#case-1--sparse-vis-articulation) before applying it.
 
-**Why this fallback:** sparse VIS articulation is common (early-stage brands; brands evolved organically without formal design system; brands recently rebranded with VIS in flux). Inferring from extant assets and marking as derivation-honest preserves intake's ability to proceed.
+**Why this fallback.** An operator may have permission to choose a typeface for one layout while the brand has yet to adopt a type standard. The absence of a grid grants no discretion by itself.
 
 ### Visual identity system articulation vs cross-medium fidelity
 
-**Default fallback:** medium-of-use specification carries within scope. A color defined as Pantone 186C for print and #C8102E for digital may render differently; the medium-specific spec applies to the medium-specific work. Where cross-medium consistency matters (a print campaign with digital companion), the operator may need to reconcile the renderings explicitly.
+**Default fallback.** Apply the authorized specification for each medium, for example Pantone 186C in print and `#C8102E` on screen. Compare the renderings for a campaign that uses both. Reconcile differences within the operator’s grant and refer proposed changes to fixed specifications to the decision owner.
 
-**Why this fallback:** visual identity systems specify cross-medium consistency at intake; the IA does not currently model medium-of-use as a structural axis. Medium reconciliation is operator-resolved.
+**Why this fallback.** Medium of use is not yet a structural axis in the IA. The operator must check which specification governs and what adjustments are permitted.
 
 ## Prose-Carried Now vs Eventually Earning Structural Carriers
 
@@ -240,7 +240,7 @@ Most. Visual identity system content has not been operationally pressured at ful
 
 2. **Does the deepening pattern absorb hybrid-shape input categories?** The answer this artifact would offer: yes, the pattern absorbs the hybrid shape — but the substance distributes across a constants-vs-applications axis the prior deepenings did not surface. The pattern's resilience holds; the specific distribution adapts. This is the hybrid-shape generalization-test result.
 
-3. **How does intake handle visual identity system articulation that is partial — logo and color but no typography or grid?** The fallback model defaults to deriving missing components from extant assets and marking as inferred-not-stated. But "missing typography" carries different operational weight than "missing brand stance" — typography deficits become operationally visible the moment text appears in any asset. Whether the architecture should prompt operator articulation for missing components rather than infer, or accept the inference and surface confidence, is unprobed.
+3. **How does intake handle a logo and colors without type or grid specifications?** Missing typography becomes visible as soon as an asset includes text. Whether to ask for the missing direction immediately or first offer a marked proposal for review remains untested.
 
 4. **How does visual identity system handle brand-system updates over time — refreshes, rebrands, sub-brand differentiation?** Visual identity system updates are common: color refreshes; typography modernizations; logo evolutions; grid system redesigns. Whether intake should re-trigger at the brand-system layer when VIS updates, what supersedes vs accumulates, how operating-reality lag is reconciled, and how the asset library's older work relates to new VIS — all unprobed.
 

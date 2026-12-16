@@ -18,15 +18,15 @@ self-superseding once Phase 2 produces a fuller model
 
 Per [`docs/ia-layered-content-redirection-note-v1.md`](ia-layered-content-redirection-note-v1.md) and [`docs/brand-discovery-digestion-architecture-sketch-v1.md`](brand-discovery-digestion-architecture-sketch-v1.md), this artifact deepens the asset library input category into an IA mapping. It is the second Phase 2 deepening artifact, after [`docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md`](brand-system-input-photography-style-guide-to-ia-mapping-v1.md).
 
-The two artifacts together cover the visual-evidence side of brand-system input — photography / image style guide articulates the brand's intended conventions; asset library demonstrates the brand's conventions in operation. Articulating both sides closes the load-bearing relationship the photography artifact set up: when prose and approved imagery diverge, the asset library carries.
+The photography guide describes intended conventions. The library shows how the brand applied them. Where the two diverge, use the images to identify the difference and check which direction governs the work.
 
 ## Why Asset Library Is the Next Deepening Surface
 
-The photography style guide artifact identified its own most pressed conflict point and resolved it by appeal to asset library: *prose articulations of photography style are abstractions of the photography itself; the work the brand has actually approved IS the brand's photography conventions in operation*. That made asset library load-bearing for the photography mapping — but it left asset library itself only at opening-sketch depth.
+The photography mapping used approved work to interpret prose. Assessing that evidence requires knowing what each image was approved for and whether the decision still applies. The opening sketch left that assessment largely unexplored.
 
 Two reasons asset library is the right next move:
 
-1. **Closes the load-bearing relationship asymmetry.** The photography artifact's resolution of the prose-vs-image conflict appealed to asset library as the fallback authority; until asset library is articulated at deepening depth, that appeal is one-sided.
+1. **Completes the visual comparison.** Read the images alongside the guide and the decisions behind them to distinguish recurring practice from an authorized exception.
 2. **Tests the deepening pattern's generalization.** Photography style guide is an *articulated-conventions* input shape. Asset library is a different shape: *demonstrated evidence*. Whether the deepening pattern (define → map → cross-mode → fallback → carrier-status) generalizes to a related-but-distinct category is itself useful information for the cross-mode synthesis surface and for milestone-8 readiness.
 
 This is not a template-filling exercise. Asset library takes a different shape because demonstrated evidence carries differently than articulated conventions.
@@ -61,7 +61,7 @@ Final approved master deliverables with full post-production state. Distinct fro
 
 ### Rejected or superseded imagery
 
-Imagery the brand has explicitly chosen not to use, or imagery that newer work has superseded. Useful as *negative evidence* — surfaces the boundary of what the brand considers on-style by showing what it has chosen to exclude.
+Imagery the brand rejected or replaced for a particular use. Treat it as *negative evidence* and check the reason and scope of the decision. A later image alone cannot establish that the earlier one was withdrawn.
 
 ### Metadata / usage / approval state
 
@@ -87,7 +87,7 @@ Style guide intake reads articulated rules and maps them to layer carriers. Asse
 
 ### Approval history as governance signal
 
-Style guides articulate intended posture; asset libraries carry approval history (what was approved when, by whom, for what context, what was later superseded). The approval history is itself architectural content — it tells intake about the brand's governance shape, where curator latitude exists, and what kinds of decisions tend to be approved versus rejected.
+Style guides state intended practice. Approval history can identify what the brand accepted, when, through whom and for which use. Check the actual grant before inferring what a curator may decide next.
 
 ### Already-structurally-explicit content vs prose-carried content
 
@@ -111,9 +111,9 @@ Asset library content distributes across IA layers differently from photography 
 
 ### Mode-specific layer (varies per mode)
 
-**Receives:** mode-specific approved imagery — campaign imagery for campaign mode; promotional imagery for marketing mode; merchandising / lifestyle compositions for collection mode; per-product imagery for SKU mode.
+**Receives.** Campaign imagery, marketing examples and merchandising compositions can inform the corresponding intermediate scopes. Per-product imagery in SKU work supplies the product reference directly.
 
-**Resolution shape:** mode-specific layer carriers are mode-bound. Asset library content here distributes naturally by mode through library organization (campaigns folder; product-photography folder; etc.). Intake's job is to identify which library segments belong to which mode, then feed each segment into the corresponding mode-specific layer.
+**Resolution shape.** Use library organization to locate relevant images. Check each image’s assigned role before carrying it into a campaign, message or collection. SKU work uses the product anchor, packet and slot without a separate intermediate layer.
 
 ### Packet layer (the strongest current carrier)
 
@@ -159,31 +159,31 @@ Asset library content frequently exhibits internal divergence. Six recurring pat
 
 ### Approved imagery vs written style guide
 
-**Default fallback:** asset library carries. The foundational visual-as-fidelity-strategy / prose-as-fallback claim from the apex aesthetic-layering pass governs this. Articulated rules are abstractions; the library is the brand's photography conventions in operation. Where they diverge, the doing is the truth.
+**Default fallback.** Give the library substantial weight as [evidence of practice](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority). When it conflicts with a binding guide, keep the applicable instruction in force unless an authorized decision or policy resolves the difference.
 
-**Why this fallback:** completes the load-bearing relationship the photography style guide artifact set up. The two artifacts together establish that prose + visual evidence is a complementary pair, with visual evidence as the authoritative member when conflict surfaces.
+**Why this fallback.** An approved image shows what passed for a particular use. It may demonstrate an exception, a departure worth investigating or the result of an adopted change. Check the decision before applying it elsewhere.
 
 ### Current imagery vs older imagery
 
-**Default fallback:** newer carries; older imagery is held as continuity reference, not authority. Same fallback the photography artifact articulated; asset library makes it concrete with actual imagery dates.
+**Default fallback.** Compare recent work with earlier references and check the effective period and scope of each decision.
 
-**Why this fallback:** brand visual posture evolves. Newer imagery reflects the brand's current state; older imagery may carry continuity value (especially for campaign-arc references) but should not authoritatively conflict with current work.
+**Why this fallback.** A new image can indicate a shift in practice while an older image remains the authorized continuity reference.
 
 ### Category-specific imagery vs brand-wide imagery
 
-**Default fallback:** category-specific carries within its category; brand-wide carries across categories where category-specific guidance is absent.
+**Default fallback.** Use category examples to interpret the brand direction. Apply a departure only where an authorized category rule or exception covers it.
 
-**Why this fallback:** mirrors the photography style guide fallback; granularity wins where it exists.
+**Why this fallback.** A close match to the product makes an image informative. Its use as a requirement depends on the role the brief assigns it.
 
 ### Campaign imagery vs evergreen imagery
 
-**Default fallback:** context-dependent. Within a campaign's world, campaign imagery is the operating reference. Outside that campaign, evergreen library imagery is the operating reference. Treat campaign imagery as scoped to campaign-mode packets unless the brand explicitly elevates a campaign visual to evergreen status (which is itself a governance event).
+**Default fallback.** Follow the campaign and evergreen references for their assigned purposes. Carry a campaign visual into evergreen work only where an authorized decision covers that use.
 
 **Why this fallback:** campaigns introduce voice or visual extensions that are intentional within the campaign but should not contaminate non-campaign work. Scoping campaign imagery preserves this boundary.
 
 ### Sparse or inconsistent libraries
 
-**Default fallback:** rely on whatever IS articulated; mark gaps; lean on photography style guide where the library is sparse but the style guide is articulated. If neither is articulated, fall back to systemic patterns from Phase 1's worked-example evidence.
+**Default fallback.** Apply the governing guidance that is available. Mark gaps and inconsistencies. Where both the guide and library are sparse, use Phase 1 examples to frame proposals for review.
 
 **Why this fallback:** sparse libraries are common (early-stage brands; recently-rebranded entities; brands with sparse archive maintenance). Inconsistent libraries are also common (rapid evolution; multiple sub-teams generating uncoordinated work). Marking gaps and divergences honestly preserves the inconsistency for operator review rather than glossing it.
 
@@ -244,7 +244,7 @@ These are paper-pressed across multiple Phase 1 + Phase 2 artifacts. They would 
 
 2. **How does the architecture handle asset library updates?** New approved imagery accumulates continuously; supersession events occur; campaign imagery moves from "current campaign" to "prior campaign" status. Phase 2 opening sketch flagged this generally; for asset library specifically, the question of whether updates should re-trigger intake at any layer (brand-system layer if posture has shifted; mode-specific layer if a new campaign extends voice; packet layer if a new reference becomes recurring) is unprobed.
 
-3. **How does the photography style guide / asset library relationship work in practice when the library has multiple stylistic registers?** Some brands maintain visually heterogeneous libraries deliberately — different registers for different modes, sub-brands, or audiences. The fallback model defaults to asset library carrying, but when the library itself contains divergent registers, intake needs to identify which register applies to which intake context. Unprobed.
+3. **How does the photography style guide / asset library relationship work in practice when the library has multiple stylistic registers?** Some brands maintain different registers for different modes, sub-brands or audiences. How well can an operator identify which register a brief calls for when several appear frequently? Unprobed.
 
 4. **How does rejected / superseded imagery flow as negative evidence into intake?** The fallback says treat as boundary signal not authority, but the operational shape of "boundary signal" is undefined. Does rejected imagery influence prompt generation? Curation criteria? Reviewer training? The architecture is silent on operationalization; the artifact preserves the input category honestly without prescribing.
 
@@ -284,7 +284,7 @@ It does not supersede the Phase 2 opening sketch, the photography / image style 
 ### Apex and architectural-pass predecessors (load-bearing for foundational claims)
 
 - [`docs/architecture-apex-definition-layer-v1.md`](architecture-apex-definition-layer-v1.md): apex definition-layer artifact; Named Limitation #1 (specific aesthetic-carrier schema) is what asset library content surfaces source material for without resolving
-- [`docs/architecture-aesthetic-layering-pass-v1.md`](architecture-aesthetic-layering-pass-v1.md): aesthetic layer-shape sketch; visual-as-fidelity-strategy / prose-as-fallback claim that grounds the asset-library-carries fallback in the photography artifact and confirms it from this side
+- [`docs/architecture-aesthetic-layering-pass-v1.md`](architecture-aesthetic-layering-pass-v1.md) — why visual evidence helps assess fidelity alongside written guidance
 
 ### Plateau marker
 

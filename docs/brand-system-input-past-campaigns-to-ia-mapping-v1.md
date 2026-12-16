@@ -31,7 +31,7 @@ The artifact reads PR #239 ([`docs/layered-reference-and-discretion-architecture
 
 Past campaigns are the brand's *historical execution evidence* — the campaign-shaped work the brand has run, including the campaign-world articulated, the creative concept and arc pursued, the asset families produced, the channels reached, the messages carried (where present), the governance trace recorded (where preserved), the assets that became references for later work, and where preservable the negative evidence of what was rejected, killed, or retired.
 
-The single load-bearing framing: **past campaigns are evidence of what the brand has done; they are not authority over what the brand should do next**. Where current articulation supersedes past-campaign content (a re-platformed brand; a refreshed visual system; a strategic pivot away from a historical posture), past campaigns retain continuity-reference value but lose authority. Where current articulation is sparse or absent and past campaigns demonstrate sustained pattern, past campaigns may carry authority by default — but the load-bearing relationship is one of demonstrated history, not articulated direction. Intake must distinguish the two cases at every point of resolution.
+**Past campaigns show what the brand has done.** A campaign record may also preserve a decision that still governs. [Carry that instruction forward](brand-ingestion-authority-propagation-and-binding-v1.md#two-paths-not-one) without renewed approval when its source, meaning, priority, scope, exceptions, permitted uses and effective period remain intact. Where guidance is sparse, use recurring patterns to propose a direction. To make a proposal binding, verify the evidence, confirm or correct its meaning and identify the authorized decision adopting it for a specified scope and period. A decision under an applicable delegation can do all three at once.
 
 ### Distinction from the other five input categories
 
@@ -77,7 +77,7 @@ Which campaign assets became references for later work — campaign heroes lifte
 
 #### Temporal context
 
-When the campaign ran; how long it remained active; what preceded and followed it; what events caused its retirement (campaign concluded; superseded by next campaign; pulled for strategic reasons; quietly retired without explicit retirement). Temporal context is what distinguishes current from historical from superseded campaign content — the load-bearing dimension for the historical-evidence-vs-authority distinction.
+Record when the campaign ran, what preceded and followed it, and why it ended where known. Check the dates of any governing decisions separately. A campaign can end while a direction recorded in its brief remains in force.
 
 #### Negative evidence (where preserved)
 
@@ -97,8 +97,8 @@ Past campaigns provide content the other input categories do not: brand platform
 
 Three named limits on the contribution:
 
-- **Past campaigns do not author current packet-level content.** They demonstrate what the brand has executed. Whether a past campaign's pattern should carry into a new packet's authorship is a separate decision — the operator's judgment about whether the pattern is current authority or historical reference, informed by the temporal-context content above.
-- **Past campaigns are not brand doctrine by default.** They are evidence. Doctrine sits in brand platform, VIS, photography style guide, and application guidelines. Past campaigns may validate doctrine, contradict it, supersede it, or pressure it — but they do not themselves constitute doctrine. The architectural posture: past campaigns inform doctrine; doctrine retains its location in the articulation-based input categories.
+- **A new packet can draw on past work.** Identify which decisions already cover the packet. Treat additional patterns as suggestions until someone authorized to decide makes them operative.
+- **Campaigns can reveal a gap in the brand’s guidance.** Compare execution with the platform, visual identity system, photography guide and application guidelines. Only an authorized change can supersede a rule, and only where the change applies.
 - **Past campaigns can be lossy about their own logic.** Executed work demonstrates outcome without always demonstrating intent. A campaign's preserved imagery may show *what* the campaign was visually without preserving *why* — what concept it was advancing, what audience it was reaching, what strategic objective it served. Intake must distinguish preserved execution evidence from inferred-from-execution intent reconstruction.
 
 ## IA Layer Mapping
@@ -126,13 +126,13 @@ Past-campaigns content distributes across IA layers in a distinctive pattern: su
 - **Collection / merchandising mode** receives historical collection / merchandising patterns where past campaigns included merchandising-shaped moments; many brands' past campaigns blur collection mode into campaign mode (a campaign featuring a curated collection edit), making clean extraction interpretive.
 - **SKU-driven mode** receives the least direct contribution; past campaigns supply historical product-photography precedent but not mode-specific overlay content for SKU mode (which has none).
 
-**Resolution shape.** Each non-SKU mode carries at least one mode-specific layer. Past-campaigns content populates that layer's content asymmetrically across the four modes — heavily for campaign mode, moderately for marketing and collection modes, lightly for SKU mode. Carriers vary per mode; held composite-anchor candidates (`messages` / `briefs` for marketing; `campaign_concept` for campaign) are paper-pressed and would fit past-campaigns content if earned, but remain held.
+**Resolution shape.** Past campaigns supply the most evidence for the campaign concept and review context. They can also inform the collection grouping or marketing message. SKU work draws on precedent without an intermediate layer. The proposed `messages` / `briefs` and `campaign_concept` carriers remain held.
 
 ### Packet layer (the strongest current carrier)
 
 **Receives.** Historical packet-template content: recurring packet shapes the brand has produced across campaigns (e.g., "every campaign launch produces a hero plus three editorial supports plus a per-channel set" — historically demonstrated); packet-level reference precedents (specific past-campaign assets that became packet-level references for derivative work, like REF-002's cross-packet reuse across PKT-SKU-009 / PKT-SKU-010 / PKT-COLL-001 in the Phase 1 evidence — a paper-pressed continuity-reference pattern); packet-level `business_intent` and `creative_intent` archival content informing new packet authorship.
 
-**Resolution shape.** Packet layer carries structurally explicit fields. Past-campaigns content flows into `approved_reference_keys` (when a past-campaign asset is elevated to current reference status), `creative_intent` text (historical-pattern-informed authorship), `bounded_creative_discretion` text (where historical execution bounds the discretion zone for similar new work), and `constraint_rules` (when a past-campaign approval pattern is operationalized as a packet-level constraint). The reuse / derivative governance question — under what conditions a past-campaign asset becomes a current packet-level reference — sits here; per the apex artifact, it is an adjacent not-yet-hardenable concern.
+**Resolution shape.** A past campaign can inform `creative_intent`. Use `approved_reference_keys` for an asset authorized as a reference here. In `bounded_creative_discretion` and `constraint_rules`, carry only the latitude and requirements authorized for this packet. Prior approvals can help explain a proposal. The conditions for reusing a governed asset in derivative work remain an open question.
 
 ### Slot layer (the role-specific narrowing carrier)
 
@@ -142,7 +142,7 @@ Past-campaigns content distributes across IA layers in a distinctive pattern: su
 
 ### Candidate generation layer
 
-**Receives.** Generally nothing directly. Candidate generation is transient by design; past-campaigns content bounds the layer's operation upstream (via slot_prompt, packet references, bounded creative discretion text) and downstream (via curation criteria).
+**Receives.** Candidate generation is transient. A past campaign can guide generation through the role assigned to a reference, an authorized instruction in `slot_prompt` or the discretion granted for the packet. Apply the governing criteria when reviewing the results.
 
 **Resolution shape.** Past-campaigns content does not flow into the candidate-generation layer structurally; it shapes the layer's inputs and outputs from adjacent layers.
 
@@ -164,23 +164,23 @@ PR #241 named past campaigns as Stage 5 // Validation of the seven-stage extract
 
 ### Stage 5 primary occupation
 
-Past-campaigns content is what Stage 5 produces: cross-validation of Stages 1–4 against the brand's accumulated execution evidence; identification of mode activation against historical operating reality; detection of where stated articulation diverges from demonstrated practice; surfacing of evolution-not-inconsistency where newer campaigns show the brand moving in a direction older articulation does not name.
+Stage 5 compares Stages 1–4 with the brand’s campaigns. Identify the modes in use and any differences between stated conventions and execution. A difference may reflect an exception, a change in direction or drift. Check the decisions behind the work before classifying it.
 
 ### Pressure on earlier stages
 
-- **Stage 1 (evidence).** Past-campaigns content validates the asset library's completeness and organization. Where past campaigns are documented in the brand's records but their assets are missing from the asset library, the library is incomplete relative to the brand's history (a recovery opportunity for intake). Where the asset library contains imagery that no documented campaign accounts for, the campaign-archive coverage is incomplete (the inverse). Per the visual-as-fidelity-strategy claim from the apex aesthetic-layering pass, the asset library carries when conflict surfaces; past campaigns help intake identify where the library is and is not complete relative to documented history.
-- **Stage 2 (articulated conventions).** Past-campaigns content validates whether photography style guide articulated conventions hold in execution. A brand's style guide says "use generous side-light"; past campaigns demonstrate whether that convention held across campaign-world variations or was bent at scale. Where they diverge, executed work carries per visual-as-fidelity-strategy — the convention has either evolved or been performative.
-- **Stage 3 (abstraction).** Past-campaigns content validates brand-platform abstractions against demonstrated brand behavior. A brand articulates "warm but not sentimental"; past campaigns demonstrate whether executed work read warm or cool, sentimental or restrained. The articulated-vs-demonstrated cross-validation surfaces where brand platform articulation is operational versus aspirational (per the brand platform deepening's "most likely to be ghostwritten or aspirational" observation).
-- **Stage 4 (application guidelines).** Past-campaigns content validates the stated mode-activation and touchpoint-set. A brand's application guidelines name campaign mode as active; past campaigns demonstrate whether the brand has actually run campaigns. The reverse case: application guidelines do not name a mode that past campaigns demonstrate the brand operating in (a brand whose application guidelines omit marketing / message-driven mode but whose past campaigns include extensive promotional touchpoint adaptations). The cross-pressure surfaces stated-vs-operating divergence the operator must resolve.
+- **Stage 1 (evidence).** Compare campaign records with the asset library. Look for missing assets and for images with no documented campaign. The library may provide the clearest evidence of visual execution. Check what the brief assigns to each image before using it to settle a choice.
+- **Stage 2 (articulated conventions).** If the photography guide calls for generous side light and campaigns repeatedly use frontal light, check for an authorized exception or a change to the guide. Continue applying the side-light requirement wherever it still governs.
+- **Stage 3 (abstraction).** A platform may ask for warmth without sentimentality. Compare the campaigns with that aim. A run of cooler work can prompt a question about the intended tone, including whether the brand now wants to depart from its past practice.
+- **Stage 4 (application guidelines).** Compare the modes and touchpoints named in the guidelines with those used in campaigns. If the archive shows promotional adaptations the guidelines omit, check what each decision allowed. A further use needs authority covering that use.
 
 ### Validation conditions
 
 Four distinct conditions shape Stage 5's validation behavior:
 
 - **Past campaigns absent.** Pre-launch brand; new-launch brand without campaign history; lapsed campaign program. Stage 5 cannot validate; the architecture relies on Stages 1–4 only. Operational pressure becomes the deferred validation mechanism — when the brand begins running campaigns, those first campaigns become Stage 5 content for future intake cycles. Architecturally: the architecture functions normally; the validation surface is unpopulated.
-- **Past campaigns stale.** The brand has campaign history but it predates significant articulation changes (re-platforming; visual identity refresh; strategic pivot). Stage 5 produces evidence that may no longer reflect current brand posture. The operator marks past-campaign content as historical-not-current; uses it for continuity reference but not authority. Architecturally: validation is partial; intake distinguishes stale evidence from current evidence at the temporal-context dimension.
-- **Past campaigns divergent.** Campaign archive shows multiple stylistic eras (rebrand mid-history; sub-team work in different registers; experimental campaigns alongside flagship campaigns). Stage 5 produces content with internal divergence. The operator identifies which register is current and operational; treats older or experimental registers as continuity references, not authority. Per the sparse-articulation note's condition 4 plus PR #241's Condition 5 (divergent).
-- **Past campaigns more operationally credible than current documentation.** The articulated input categories (brand platform; VIS; photography style guide; application guidelines) are sparse, outdated, or contradictory; the past-campaigns archive is rich and coherent. Per visual-as-fidelity-strategy, demonstrated work carries when articulated guidance diverges or is absent. Stage 5 becomes the architecture's primary source of brand-system content in this case, with Stages 1–4 reduced to thin overlays. The operator may use Stage 5 evidence to backfill what Stages 1–4 should articulate (an intake-driven update to current articulation; operator-side, not architectural).
+- **Past campaigns stale.** After a rebrand, identify which earlier instructions the new direction replaced and where. Keep earlier work for continuity. Check which instructions, if any, still apply outside the change.
+- **Past campaigns divergent.** Separate different eras, teams and experiments. Check the intended use and scope of each treatment. Where the applicable direction is unclear, leave the choice open for the decision owner or a delegate authorized to settle it.
+- **Past campaigns better documented than current guidance.** Consult a coherent archive early when written guidance is thin or contradictory. Use the strongest examples to propose missing content for Stages 1–4. [Evidence ranking](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority) alone cannot settle a conflict or authorize a new requirement.
 
 ### Defers when sparse or absent
 
@@ -188,11 +188,11 @@ When past-campaigns content is sparse or absent (the brand has thin campaign his
 
 - **Stage 4 application guidelines** as the closest cross-validation surface for mode-activation and touchpoint-set (less load-bearing without past-campaign validation).
 - **Stage 1 asset library** as the closest cross-validation surface for executed conventions (asset library provides imagery without the campaign envelope, which is less informative for arc continuity and channel propagation but adequate for execution-level conventions).
-- **Stage 6 worked-example defaults** for content that cannot be cross-validated against any available evidence.
+- **Stage 6 worked examples** as possible starting points where validation is unavailable. Identify the gap. Apply a default only within the scope of its adoption or an applicable delegation.
 
 ### Iteration cases
 
-Stage 5 surfaces evolution that contradicts earlier stages (sparse-articulation condition 4's past-vs-current case): newer campaigns showing the brand moving in a direction older articulation does not name. The operator returns to whichever earlier stage holds the contradicted content and resolves per the layered fallback chain — typically current guidelines carry as default, but if past-campaign deviation is the intended evolution, the operator re-articulates the upstream guideline. The feedback loop from Stage 5 back to Stages 2–4 is part of the iterative intake pattern PR #241 named.
+When recent campaigns differ from an earlier instruction, return to the relevant stage in Stages 2–4. Look for a decision that explains the difference. An exception permitting frontal light in one campaign leaves the side-light rule in force elsewhere. If the brand adopted a wider change, carry it through for the uses and period it covers. An operator can propose a revision to the guide and can make it binding only with authority to revise that guide. Keep the existing direction where it still applies and refer unresolved conflicts beyond the grant to the decision owner.
 
 ## Four-Mode Pressure
 
@@ -235,19 +235,19 @@ Per PR #239's scale-legibility test criterion: a non-author operator should be a
 ### What a non-author operator would need to reconstruct
 
 - **Which campaign evidence was inspected.** The campaign archive's coverage may exceed what intake actually examined; downstream readers cannot distinguish "this campaign was reviewed and contributed content" from "this campaign exists in the archive but was not reviewed." Currently absent; overlaps with PR #241's presence-of-inspection trace dimension.
-- **Which campaign is current vs historical vs superseded.** The temporal-state assignment for each past-campaign content piece — does it represent current operating reality, historical reference, or actively-superseded posture? This is the past-campaigns-specific trace dimension; it does not cleanly map to PR #241's five named dimensions and surfaces here as a candidate **temporal-state trace** (sixth candidate dimension). Held; not proposed as carrier.
-- **Which content was lifted from campaign evidence.** Lifted-verbatim content (a specific past-campaign asset linked as current reference; a verbatim phrase from a campaign brief carried into current intent text). Overlaps with PR #241's derivation-basis trace dimension; specifies the "lifted" sub-value.
+- **Which content is current, historical or superseded.** Distinguish when a treatment appeared from when an instruction took effect, expired or was replaced. Identify the decision behind any change of scope. This proposed sixth dimension, the **temporal-state trace**, remains held alongside PR #241’s five trace dimensions.
+- **Which content was copied from a campaign.** Identify the original asset or wording, the role it serves here and the decision covering that use. A verbatim phrase is a direct lift in PR #241’s derivation-basis trace. Its authority still depends on the source and the scope of use.
 - **Which content was inferred from campaign patterns.** Inferred-from-cross-campaign-pattern content (a recurring narrative motif inferred from three campaigns; a photographic posture inferred from sustained execution). Overlaps with derivation-basis under the "inferred-from-evidence" sub-value; the evidence-basis is specifically cross-campaign pattern recognition.
-- **Which content was rejected as obsolete or non-authoritative.** Rejected-because-superseded content (past-campaign content the operator examined but excluded from current intake because it reflects superseded brand posture). Currently absent; overlaps with negative-evidence handling — at the intake site rather than at the asset-library negative-evidence handling the asset-library deepening surfaced.
-- **How conflicts between past campaigns and current guidelines were resolved.** Conflict-resolution trace for the case PR #241's Condition 3 (contradictory) handles at the cross-source-divergence level — specifically the past-campaigns-vs-current-articulation conflict and its resolution. Overlaps with PR #241's fifth trace dimension (contradiction-resolution); applies specifically to the temporal-conflict case.
+- **Which content was set aside and why.** Distinguish an example omitted as irrelevant from a requirement displaced by a later decision. Preserve the earlier scope and the basis for setting it aside. This is negative evidence at intake.
+- **How conflicts with current guidance were resolved.** For PR #241’s contradiction-resolution trace, identify the rule applied or the person or agent who decided under a specific grant. State which uses and period the decision covers. Flag unresolved questions.
 
 ### What is currently prose-carried
 
-Past-campaigns content distributes downstream into existing prose carriers when integrated into current intake: `creative_intent` text (historical-pattern-informed authorship); `bounded_creative_discretion` text (where historical execution bounds the discretion zone); `capture_reason` / `capture_notes` text (curation reasoning referencing past-campaign precedent); reference linkage in `approved_reference_keys` for past-campaign assets elevated to current reference status. The prose carriers absorb the content; the source-attribution, temporal-state assignment, and conflict-resolution trace do not surface structurally.
+An operator can draw on campaign evidence in `creative_intent` and explain a choice in `capture_reason` or `capture_notes`. The discretion described in `bounded_creative_discretion` comes from the applicable grant. An `approved_reference_keys` link identifies the chosen reference. These fields alone leave the source, effective period and basis for resolving a conflict hard to reconstruct.
 
 ### What remains operator-continuous
 
-The full chain from past-campaigns archive inspection through temporal-state classification (current / historical / superseded), content lift / inference / rejection decisions, and conflict resolution against current articulation lives in operator continuity. At one-operator continuous-context scale, the operator carries the chain verbally; at any scale beyond one operator, the chain is structurally absent. The temporal-state trace dimension makes the scale-legibility frontier sharper for past-campaigns intake than for the other input categories — the same content can be lifted as current authority, retained as historical reference, or rejected as superseded, and the architecture has no carrier that distinguishes these three downstream uses.
+The operator may remember which campaigns were inspected and why a treatment carried forward. A second operator needs to distinguish a historical example, a still-binding instruction and a proposal for a new use of the same material. The architecture lacks a structural record of that distinction and of the decision behind any change.
 
 ### No carrier proposal
 
@@ -257,7 +257,7 @@ This artifact does not propose minimum-trace fields, structural carriers for pas
 
 What this deepening clarifies at this evidence depth:
 
-- **Past campaigns are historical execution evidence, not brand doctrine by default.** The load-bearing analytical distinction. Past campaigns may validate articulated brand-system content, contradict it, supersede it, or pressure it, but they do not themselves constitute authority over what the brand should do next — doctrine sits in the articulation-based input categories (brand platform; VIS; photography style guide; application guidelines). Where current articulation is sparse or absent and past campaigns demonstrate sustained pattern, past campaigns carry conditional authority — but the relationship is one of demonstrated history with conditional weight, not articulated direction.
+- **Past campaigns document execution.** Repeated practice can support a proposed change even when written guidance is sparse. A campaign record may preserve an authorized exception or replacement. Apply it only to the work and period covered by that decision.
 - **Past campaigns are the campaign-as-execution-unit input category, distinct from asset library at the imagery layer.** Asset library is approved imagery as a flat or thinly-organized population; past campaigns are execution-units of which imagery is one element among campaign-world, arc, channel-propagation, governance, and outcomes. The categories overlap at the imagery layer; past campaigns carry the execution-unit envelope asset library does not.
 - **Past campaigns introduce a temporal dimension the other five input categories do not carry structurally.** Current / historical / superseded temporal-state classification per content piece is past-campaigns-specific and stresses scale-legibility at a dimension PR #241's five trace dimensions do not cleanly cover. A candidate sixth trace dimension — **temporal-state trace** — surfaces here without being proposed for carrier promotion. It joins the inventory of held trace-related candidates.
 - **Past campaigns are the only input category that contributes structurally-recognizable content at the governed-asset layer.** Via the governed-output continuity reference function (per PR #239's ninth reference function), past-campaign governed assets become upstream inputs for derivative packets. The reuse / derivative governance question — under what conditions, with what governance applied — is the held question this contribution sharpens without resolving.
@@ -319,7 +319,7 @@ It does not supersede the Phase 2 opening sketch, the five prior input-category 
 
 ### Architectural framing this artifact reads against
 
-- [`docs/layered-reference-and-discretion-architecture-v1.md`](layered-reference-and-discretion-architecture-v1.md): PR #239 layered reference and discretion architecture v1; nine-fold reference-function taxonomy (campaign-world reference, governed-output continuity reference, family-coherence reference all load-bearing for past-campaigns intake); eight-layer normative hierarchy; nine-site creative-discretion decomposition; scale-legibility test criterion
+- [`docs/layered-reference-and-discretion-architecture-v1.md`](layered-reference-and-discretion-architecture-v1.md) covers the nine reference functions, including campaign-world, governed-output continuity and family-coherence references. The mapping also uses the nine sites of creative discretion and the scale-legibility test. The eight layer names distinguish five scopes and three production stages.
 - [`docs/architecture.md`](architecture.md): current-architecture front door; Brand-System Layer Status; Curation-Premise Architectural Fork; Scale-of-Operation Held Question
 - [`docs/architecture-apex-definition-layer-v1.md`](architecture-apex-definition-layer-v1.md): apex definition-layer artifact; three Named Limitations carried forward; reuse / derivative governance held question
 - [`docs/structured-ia-model-v1.md`](structured-ia-model-v1.md): canonical structured form; held candidates inventoried in prose

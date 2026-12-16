@@ -31,7 +31,7 @@ It directly pressures:
 - **Brand-system layer** — Phase 1 named this layer as currently unmodeled across all four modes; photography style is one of its most legible content surfaces
 - **Category / product-class variation** — photography style typically adapts per category (furniture vs apparel vs food); intake must resolve the brand's category-specific style
 - **Packet / slot specificity** — slot_prompt prose currently carries role-specific composition / lighting language; photography style guide is the source for that prose
-- **Fallbacks when prose and image evidence diverge** — the foundational visual-as-fidelity-strategy claim resolves this; photography style guide is the surface where this divergence most often surfaces
+- **Fallbacks when prose and image evidence diverge** — identify the discrepancy in the images and check which instruction governs the disputed choice
 
 Brand platform is upstream but more philosophical. Asset library is powerful but could become operational / curatorial too quickly. Photography / image style guide is the cleanest bridge between brand-system input and visual asset production IA at this evidence depth.
 
@@ -103,7 +103,7 @@ What populates this layer is the brand's most stable photography conventions —
 
 **Receives:** mode-specific photography adaptations. Per Phase 1's mode-specific layer findings: collection / merchandising mode has grouping-aesthetic photography conventions (multi-subject framing; relational composition); marketing / message-driven mode has touchpoint-aspect-ratio adaptations (hero / tight / supporting variants); brand campaign / editorial mode has campaign-world coherence conventions (light direction; generosity register; voice continuity); SKU-driven mode has the cleanest case (per-SKU framing without mode-specific overlay).
 
-**Resolution shape:** mode-specific layer carriers are mode-bound. Intake identifies which photography adaptations the brand's style guide covers per mode the brand operates in. Style-guide sections typically map to mode-specific layer content as: "Editorial Photography" → campaign mode; "Email Hero Imagery" → marketing mode; "Catalog Pages" → SKU mode; "Lookbook / Capsule" → collection mode. The mapping is not literal across brands; intake interprets the section structure.
+**Resolution shape.** Read each section for its intended scope. Editorial photography might describe a campaign, email heroes a marketing message, and a lookbook a collection. Catalog guidance for an individual SKU can apply at the product, packet or slot without adding an intermediate layer.
 
 ### Packet layer (the strongest current carrier)
 
@@ -149,33 +149,33 @@ Photography / image style guide content rarely arrives complete. The Phase 2 ope
 
 ### Prose guide vs asset library conflict
 
-**Default fallback:** asset library carries. Per the foundational visual-as-fidelity-strategy / prose-as-fallback claim from the apex aesthetic-layering pass, visual is the strategic primitive; prose is fallback and pressure-relief. When prose says one thing about lighting and the asset library demonstrates another, the library is the honest read of the brand's actual photography conventions.
+**Default fallback.** Compare the guide with approved images to see how the brand has handled lighting. Where practice differs, [use the library to support a proposal](brand-ingestion-authority-propagation-and-binding-v1.md#fallback-precedence-is-not-authority). Keep the governing direction until an authorized change or applicable policy resolves the conflict.
 
-**Why this fallback:** prose articulations of photography style are abstractions of the photography itself. The work the brand has actually approved IS the brand's photography conventions in operation. Where they diverge, the doing is the truth.
+**Why this fallback.** A photograph can show the lighting more precisely than prose. Check whether the brief designates it as the lighting reference, assigns it another role or merely supplies an example.
 
 ### General style guide vs category-specific examples
 
-**Default fallback:** category-specific examples carry within their category; general guide carries across categories where category-specific guidance is absent. Granularity wins where it exists; breadth wins where granularity is absent.
+**Default fallback.** Apply the general guide within its scope. Look for an authorized category exception before departing from it.
 
-**Why this fallback:** photography conventions adapt per category. A brand's general "use generous side-light" rule may be category-overridden by "for jewelry, use direct top-light to render gemstone fire." Within jewelry, the category-specific rule is the operational rule.
+**Why this fallback.** A jewelry rule can require direct top light to show gemstone fire where the general guide calls for generous side light. An image of a top-lit stone can support that proposal. The exception governs once authorized for jewelry.
 
 ### Channel guideline vs campaign precedent
 
-**Default fallback:** context-dependent. For recurring channels (email hero, web banner, social tile), the channel guideline is the operational rule. For campaign-anchor work where a campaign concept defines the photography posture, the campaign precedent is the operational rule for assets in that campaign's world.
+**Default fallback.** Apply channel requirements and campaign direction together wherever possible. For a conflict, check whether an authorized exception covers the specific channel, campaign and use. Refer any unresolved choice beyond the operator’s grant to the decision owner.
 
 **Why this fallback:** channel guidelines and campaign precedents address different scopes. A campaign that adopts an unusual lighting register for arc / voice reasons does not invalidate the channel's general lighting convention for non-campaign work.
 
 ### Absent photography guidance
 
-**Default fallback:** derive from asset library; mark as inferred-not-stated. Asset library is the brand's accumulated photography conventions in implicit form even where prose articulation is sparse.
+**Default fallback.** Derive a proposed convention from the library and mark it `inferred-not-stated`. A designer may use it within existing discretion. Making it a standing instruction requires authority to set the standard.
 
 **Why this fallback:** photography guidance absence is common; demanding articulation up front would block intake. Inferred-not-stated content is honest about its evidence basis and reversible when the brand articulates explicitly later.
 
 ### Contradictory reference images
 
-**Default fallback:** newer / more-specific reference carries; older / more-general reference is held as continuity reference, not authority. Flag the conflict for operator review.
+**Default fallback.** Compare the dimensions assigned to each image. If two references govern the same dimension and disagree, check for an authorized priority rule or refer the conflict to whoever can decide it.
 
-**Why this fallback:** photography style evolves. Contradiction between older and newer reference imagery typically reflects evolution rather than inconsistency. The newer reference is closer to the brand's current posture; the older reference may still carry continuity value but should not authoritatively conflict with current work.
+**Why this fallback.** Newer or more specific work helps locate possible changes. An earlier reference can still govern continuity even when more recent work looks different.
 
 ## Prose-Carried Now vs Eventually Earning Structural Carriers
 
@@ -230,17 +230,17 @@ Photography style intake provides source material for these positions; whether p
 
 ## Open Questions
 
-1. **How does photography style at the brand-system level resolve when category-specific or mode-specific style differs?** The mapping above states defaults (category-specific carries within category; mode-specific carries within mode). The harder case is when brand-system content is itself partial and conflicts surface only at lower-layer specificity. Intake architecture handles this by flagging inferred-not-stated content; whether that fallback scales when the brand has substantial implicit photography style across the asset library is unprobed.
+1. **How does photography style at the brand-system level resolve when category-specific or mode-specific style differs?** Check whether an authorized direction resolves the difference. When a broad guide is incomplete, can operators consistently identify which apparent conventions remain proposals across a large library? Unprobed.
 
 2. **When does a photography style element escape "prose-carried" into structural representation?** Per the apex's *structure earns its keep when observed operational pressure surfaces a need*, the answer is: when prose discipline breaks operationally. The four-mode evidence has not yet broken prose discipline for any photography style element. Marketing and campaign mode operational testing (held) are the surfaces where breakage might surface.
 
 3. **How does photography style interact with the implementation-vs-conceptual goal distinction?** The distinction is sharpest in campaign mode per Phase 1. Photography style guide is the source of both implementation conventions (technical: lighting / composition / framing) and conceptual conventions (voice / world / arc continuity). Whether intake should articulate these as separate carriers or treat them as facets of one style is unprobed.
 
-4. **Are some style elements always at brand-system level vs always at slot level vs always context-dependent?** Brand-level constants (palette / type / mark) are clearly brand-system layer. Specific framing for one slot is clearly slot layer. Lighting register is *typically* brand-system but campaign-mode editorial voice may override it. Composition is typically slot-specific but a brand may have brand-system composition principles. The mapping is empirically variable; intake handles each brand's actual articulation.
+4. **Are some style elements always at brand-system level vs always at slot level vs always context-dependent?** Palette, type and mark often apply brand-wide. A framing instruction can apply to one slot, although a brand can also set general composition principles. A campaign may have an authorized exception to the prevailing lighting register. Check the scope of the actual direction.
 
 5. **How does intake handle photography style updates over time?** Photography style evolves with brand evolution; new campaigns introduce style extensions; visual systems get refreshed. The opening sketch flagged this as Phase 2 question 2. For photography specifically: when a brand introduces new lighting conventions for one campaign, does that update the brand-system layer, the campaign-mode layer, or stay isolated as the campaign's deviation? Operational pressure on this question is unprobed.
 
-6. **What is the relationship between photography / image style guide and asset library as separate input categories?** Photography style guide is the brand's articulation of its photography conventions; asset library is the brand's accumulated photography work. The fallback model says asset library carries when prose contradicts (visual-as-fidelity claim). But the two categories are not redundant: prose guide articulates intent; asset library demonstrates execution. Intake handles them as separate categories with shared content surfaces; the precise relationship is held for the asset library deepening artifact when it is produced.
+6. **What is the relationship between photography / image style guide and asset library as separate input categories?** The guide states intent and the library demonstrates execution. Intake compares the two while retaining each source’s role. A discrepancy warrants checking whether an exception or an adopted change explains it.
 
 7. **Does this mapping generalize across brand archetypes?** The mapping above is shaped by Phase 1's worked-example evidence (furniture brand Furniture v1; D2C apparel archetype in the cross-mode probes; heritage refined-living archetype in the campaign probe). Whether it generalizes to brands in spaces the Phase 1 evidence did not cover (food / beverage; cosmetics; technology; service brands without product photography burden) is unprobed.
 
@@ -273,7 +273,7 @@ It does not supersede the Phase 2 opening sketch, the Phase 1 cross-mode synthes
 ### Apex and architectural-pass predecessors (load-bearing for the mapping's foundational claims)
 
 - [`docs/architecture-apex-definition-layer-v1.md`](architecture-apex-definition-layer-v1.md): apex definition-layer artifact; Named Limitation #1 (specific aesthetic-carrier schema) is what the photography style intake provides source material for without resolving
-- [`docs/architecture-aesthetic-layering-pass-v1.md`](architecture-aesthetic-layering-pass-v1.md): aesthetic layer-shape sketch; visual-as-fidelity-strategy / prose-as-fallback claim that grounds the prose-vs-asset-library conflict resolution
+- [`docs/architecture-aesthetic-layering-pass-v1.md`](architecture-aesthetic-layering-pass-v1.md) — how visual references support fidelity when comparing prose and approved work
 - [`docs/architecture-vocabulary-pass-v1.md`](architecture-vocabulary-pass-v1.md): vocabulary precision pass; the *structure earns its keep when operational pressure surfaces a need* boundary that bounds when photography style content escapes prose into schema
 
 ### Plateau marker

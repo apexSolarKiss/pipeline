@@ -820,7 +820,7 @@ instructions for the same section in the checkout-local
 `protocol/procedures/handoffs-and-transcripts.md`.
 
 The exact AP intake destination is the current intent-inbox path declared by
-`asset-pipeline-ASK-EXTERNAL/_INDEX-asset-pipeline-ASK.md`. Do not hard-code
+`pipeline-EXTERNAL/_INDEX-pipeline.md`. Do not hard-code
 or infer a different path from historical records.
 
 ## Direct Push to Main (AP layer)

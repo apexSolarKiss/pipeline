@@ -145,7 +145,7 @@ This diagram is the first repo-native asset-pipeline-ASK architecture-tree absor
 
 This bundle was first absorbed here at `source-v2 // render-v9`, aligning with the other repo-native bundles. The architecture-tree current tuple is `source-v9 // render-v17` (2026-12-13). Source advances when the authored tree data changes; render advances only when the renderer realization changes.
 
-The operator-side ecology-ASK diagram package and historical render iterations remain in `asset-pipeline-ASK-EXTERNAL/scratch/` and are not repo truth.
+The ecology-ASK diagram package and historical render iterations remain in operator-side scratch, outside repo truth.
 
 ## What this folder does not carry
 

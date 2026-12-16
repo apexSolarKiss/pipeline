@@ -931,7 +931,9 @@ Do not speculate about Airtable record contents when the connector can answer di
 
 ### Public Airtable Links in Repo-Readable Surfaces
 
-Any Airtable base linked from a repo-readable surface (README, docs) must be a public read-only "Share to web" link (the `/shr…` form), not a bare base URL (`/app…`). A bare base URL gates public readers behind Airtable sign-in, so a cold visitor following a repo link to such a base hits a login wall, not the evidence. Before committing an Airtable link, enable "Share to web" (read-only) on the base or view and verify the resulting `/shr…` link loads in a logged-out browser. Share-link creation is an Airtable-UI action; the connector cannot create or verify public share links. Because a full-base "Share to web" link exposes every table in that shared base, clear operator-side residue from the shared scope first.
+Link to Airtable from the README and docs only through public, read-only "Share to web" links (`/shr…`). A bare base URL (`/app…`) requires sign-in. Confirm authority to publish the intended scope. A full-base share exposes every table in the base. Keep operator-only material private.
+
+Check [Airtable Mutation Discipline](#airtable-mutation-discipline) before enabling sharing or clearing material. Confirm that the authorization covers each intended action. If the permitted scope cannot be shared safely, omit the link. Create authorized share links in the Airtable UI. The connector cannot create or verify public share links. Before committing a link, verify in a logged-out browser that it opens and exposes only the permitted material.
 
 ### Generation State Model
 
@@ -952,20 +954,21 @@ Examples:
 
 ## Airtable Mutation Discipline
 
-Airtable is a disposable prototype surface. The repo is the durable asset.
-
-Airtable mutations rely on:
-
-- **Plan-Before-Execute Rule** — state exact target, intended action, non-actions, and terminal stop point before mutation.
-- **Structured Change Summary** — after mutation, capture why the change exists, what changed, what did not, and what remains out of scope.
+**Plan-Before-Execute Rule.** Before every mutation, identify the authorized job, exact base and affected records or schema, intended operations, exclusions, stopping point and what must survive. Check what the change could trigger, including writes to other bases, changes in access and charges. If unexpected state appears, stop and re-propose.
 
 This applies uniformly across schema mutation, field creation, field deletion, lookup-field creation, Airtable AI field-agent configuration, generation invocation, generated-asset creation, output-slot linking, and slot-status changes.
 
-Per-action ASK authorization is not required when plan and change summary discipline is observed.
+**Replaceable test copies.** Use the lighter procedure only if the authorized job names the test copy as replaceable and covers the operation. The change and any actions it triggers must leave protected material untouched. Identify what could be lost. Confirm that retained inputs can restore it and that the change preserves required links and dependent work. Within these limits, covered actions need no individual ASK approval.
 
-If a mutation reveals unexpected state, stop and re-propose.
+**Protected work.** Protect retained demonstrations, evidence and working review records wherever they reside, including in test copies. Treat the target as protected if any test-copy condition fails or is uncertain. Identify ASK’s authorization covering the target and the proposed change. One grant can cover a bounded batch. Hold uncovered actions. Permission to append feedback covers neither a reset nor a replacement.
 
-Doctrine-touching mutations still warrant heavier care; see Prototype-Bounded vs Doctrine-Touching Mutation.
+Preserve the brief, evidence, exact version, provenance, selection and its basis, approver, permitted use and restrictions. Distinguish the decision-maker from whoever records the decision. Verify these relationships after the change.
+
+**Resets.** Recheck eligibility immediately before a reset. Stop if protected material has appeared or a concurrent review could be lost. Use a fresh authorized copy if the risk remains. If ASK has authorized preservation elsewhere, verify the complete linked record at its destination and confirm the reset is still safe and within scope before proceeding.
+
+Existing limits on sharing, invitations, spending, publication, release and review remain in force. Planning and inspection grant no additional authority. Changes to shared concepts still require [heavier review](#prototype-bounded-vs-doctrine-touching-mutation).
+
+**Structured Change Summary.** After the mutation, report its purpose, what changed, what was preserved and what remains outside scope.
 
 ## Airtable Schema-Fit Rule
 
@@ -988,7 +991,7 @@ Distinguish:
 - prototype-bounded schema mutation (cheap, reversible, affects only active prototype surface)
 - doctrine-touching schema mutation (defines shared concepts, cross-mode framing, or long-term schema structure)
 
-Prototype-bounded mutations may compress to a bounded probe-and-do path when authorized.
+Prototype-bounded mutations may use a shorter procedure when authorized. For Airtable, this requires a [qualifying replaceable test copy](#airtable-mutation-discipline).
 
 Doctrine-touching mutations require heavier discipline.
 
@@ -1083,7 +1086,7 @@ Either substrate is acceptable. The cadence rules above do not change with subst
 - Stop at exact scoped diff before commit.
 - State the plan before executing.
 - Match the unit of work to the level of the question; do not let "smallest unit" prevent zooming out to architecture scale.
-- State the plan before Airtable mutation; capture a structured change summary after.
+- Follow [Airtable Mutation Discipline](#airtable-mutation-discipline). Plan every change, check the target and authority, preserve evidence and review records, then verify and summarize the result.
 - Attempt architecture models before opening planning chains.
 - Consult the grounding note for foundational premises.
 - Do not keep proving accepted premises.

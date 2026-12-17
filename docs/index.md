@@ -244,7 +244,7 @@ Earlier SKU-driven Furniture v1 Airtable proofing:
 - [docs/airtable-cycle-3-stress-test-findings-sku-driven-furniture-v1.md](airtable-cycle-3-stress-test-findings-sku-driven-furniture-v1.md): cycle 3 stress test findings
 - [docs/airtable-cycle-4-contradiction-plan-sku-driven-furniture-v1.md](airtable-cycle-4-contradiction-plan-sku-driven-furniture-v1.md): cycle 4 contradiction plan
 - [docs/airtable-cycle-4-contradiction-attempt-partial-findings-sku-driven-furniture-v1.md](airtable-cycle-4-contradiction-attempt-partial-findings-sku-driven-furniture-v1.md): partial cycle 4 findings
-- [docs/airtable-cycle-4-contradiction-completion-findings-sku-driven-furniture-v1.md](airtable-cycle-4-contradiction-completion-findings-sku-driven-furniture-v1.md): completed cycle 4 findings
+- [docs/airtable-cycle-4-contradiction-completion-findings-sku-driven-furniture-v1.md](airtable-cycle-4-contradiction-completion-findings-sku-driven-furniture-v1.md): completed cycle 4 findings · [earlier partial attempt](airtable-cycle-4-contradiction-attempt-partial-findings-sku-driven-furniture-v1.md)
 
 Attachment-input and prompt-artifact continuity chain:
 
@@ -262,12 +262,12 @@ This earlier input-side work remains trigger-based / held unless the linked docs
 ### Cross-Mode Airtable Proof
 
 - [docs/airtable-collection-merchandising-proof-plan-v1.md](airtable-collection-merchandising-proof-plan-v1.md): collection / merchandising proof plan
-- [docs/airtable-collection-merchandising-cycle-1-findings-v1.md](airtable-collection-merchandising-cycle-1-findings-v1.md): collection / merchandising cycle 1 findings
+- [docs/airtable-collection-merchandising-cycle-1-findings-v1.md](airtable-collection-merchandising-cycle-1-findings-v1.md): collection / merchandising cycle 1 findings · [proof plan](airtable-collection-merchandising-proof-plan-v1.md)
 - [docs/airtable-marketing-message-driven-proof-plan-v1.md](airtable-marketing-message-driven-proof-plan-v1.md): marketing / message-driven proof plan
-- [docs/airtable-marketing-message-driven-cycle-1-findings-v1.md](airtable-marketing-message-driven-cycle-1-findings-v1.md): marketing / message-driven cycle 1 findings
+- [docs/airtable-marketing-message-driven-cycle-1-findings-v1.md](airtable-marketing-message-driven-cycle-1-findings-v1.md): marketing / message-driven cycle 1 findings · [proof plan](airtable-marketing-message-driven-proof-plan-v1.md)
 - [docs/airtable-campaign-editorial-proof-plan-v1.md](airtable-campaign-editorial-proof-plan-v1.md): campaign / editorial proof plan
-- [docs/airtable-campaign-editorial-cycle-1-findings-v1.md](airtable-campaign-editorial-cycle-1-findings-v1.md): campaign / editorial cycle 1 findings
-- [docs/airtable-campaign-editorial-cycle-1-rerun-findings-v1.md](airtable-campaign-editorial-cycle-1-rerun-findings-v1.md): campaign / editorial cycle 1 rerun findings
+- [docs/airtable-campaign-editorial-cycle-1-findings-v1.md](airtable-campaign-editorial-cycle-1-findings-v1.md): campaign / editorial cycle 1 findings · [proof plan](airtable-campaign-editorial-proof-plan-v1.md)
+- [docs/airtable-campaign-editorial-cycle-1-rerun-findings-v1.md](airtable-campaign-editorial-cycle-1-rerun-findings-v1.md): campaign / editorial cycle 1 rerun findings · [proof plan](airtable-campaign-editorial-proof-plan-v1.md) · [first run](airtable-campaign-editorial-cycle-1-findings-v1.md)
 
 The cross-mode Airtable proof covers collection, marketing, and campaign modes. It does not make SKU-driven Furniture v1 output-slot doctrine universal.
 

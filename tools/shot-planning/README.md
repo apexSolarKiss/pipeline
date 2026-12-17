@@ -2603,7 +2603,7 @@ This table is written by hand: the step has no bindings. Each input is wrapped i
 
 1. **Source:** these files, tested locally ([Tests](#tests)).
 2. **Build copy:**
-   - Duplicate the base privately, "AP-ASK demo // build copy".
+   - Duplicate the base privately, "pipeline demo // build copy".
    - Confirm it has no base or page share.
    - Confirm it kept the IDs that G2a, Snapshot, Accept and G1 hard-code.
    - Set G2a to `dry-run` (K14), and save the copy's own §7.8 values.

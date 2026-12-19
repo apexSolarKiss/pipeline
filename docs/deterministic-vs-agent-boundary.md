@@ -27,9 +27,7 @@ In agent-assisted finishing, the operator starts from an identified image and it
 
 Choosing the repair, replaying its assembly and judging its quality are different acts. The full production definition remains the evaluation basis even when a tool receives only selected inputs. A source or working image supplies the features assigned to it; its incidental details do not automatically become constraints.
 
-**Photographic integration.** When inserting, replacing or moving an object in a photograph, explicitly assess whether the object looks like it belongs in the photographed scene. Before returning the image for review, examine the whole composition at its intended viewing size and inspect the edited area at native resolution.
-
-Check lighting separately. Compare the object with nearby surfaces under the same light. Look at exposure, color and the way the material reflects light. Inspect points of contact and consider where a cast shadow would be visible. Use the photograph to judge how dark that shadow should be, which way it should fall and how soft its edges should look. An edit can preserve every protected pixel and still look pasted in.
+**What the preservation check proves.** Suppose a retailer asks for a jacket’s color to match an approved swatch. The brief also requires the herringbone weave shown in the product photograph to remain visible. The revision matches the swatch and preserves every pixel outside the jacket, but the fabric now looks smooth. It passes the pixel check and fails the brief. The mask limits where pixels can change. The brief defines what must survive inside that area.
 
 ## Delegated production judgment
 
@@ -62,8 +60,6 @@ The decision owner remains answerable. The [candidate workspace contract](applic
 - using agent-assisted behavior as a catch-all bucket for unresolved architecture
 
 ## Working rule
-
-A production check can be useful across jobs even when the remedy changes each time. Keep enough of a worked example to show the symptom and how to judge the correction. For a frame that looks pasted onto a wall, compare how light falls on the frame and the wall behind it. Derive any shadow adjustment from the new photograph.
 
 As an operation recurs and its inputs, result and checks become clear, capture it in a reusable tool. Change the method within the brief; revise the direction or accept a result only under authority covering that act.
 

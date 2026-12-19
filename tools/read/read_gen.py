@@ -476,6 +476,10 @@ def config_problems(tree):
             out.append("STRUCTURE-PATH  site exclusion %r ends in / but names a file" % p)
         elif not p.endswith("/") and os.path.isdir(tree.abspath(bare)):
             out.append("STRUCTURE-PATH  site exclusion %r names a directory; write it with a trailing /" % p)
+    for path, entry in tree.rendered.items():
+        description = entry.get("description")
+        if not isinstance(description, str) or not description.strip():
+            out.append("STRUCTURE-DESCRIPTION  %s needs a non-empty description in declared.json" % path)
     for d in cfg["documents"]:
         if path_ok(d["path"], "document", site) and not tree.exists(d["path"]):
             out.append("UNRESOLVED  document %s: no such file" % d["path"])
@@ -1501,7 +1505,7 @@ def shell_close(tree, page, footer_actions, nav_local, nav_utilities):
 
 
 def crumb(tree, page, label):
-    return ('<a href="%s">documents</a> <span class="sep" aria-hidden="true">//</span> '
+    return ('<a href="%s">technical docs</a> <span class="sep" aria-hidden="true">//</span> '
             '<span class="page" aria-current="page">%s</span>' % (esc(tree.rel(page, tree.index_path())), esc(label)))
 
 
@@ -1569,7 +1573,8 @@ def render_document(tree, entry, report):
             siblings.append("      <li data-surface-nav-current></li>\n")
         else:
             siblings.append('      <li><a href="%s">%s</a></li>\n' % (esc(tree.rel(page, tree.page_path(d["path"]))), esc(d["label"])))
-    doc = head_block(tree, page, tree.ident["title"] + " // " + entry["label"], title, LOCAL_CSS + CHROME_CSS,
+    doc = head_block(tree, page, tree.ident["title"] + " // " + entry["label"], entry["description"],
+                     LOCAL_CSS + CHROME_CSS,
                      [("source-path", path), ("source-sha256", sha256(raw))])
     doc += shell_open(tree, page, crumb(tree, page, entry["label"]))
     doc += '<article class="doc-flow">\n' + body + "</article>\n"
@@ -1578,7 +1583,7 @@ def render_document(tree, entry, report):
     front = tree.rel(page, fl["href"])
     doc += shell_close(
         tree, page,
-        [action(index, "documents"), action(front, fl["label"]), action(tree.github(path), "GitHub", external=True),
+        [action(index, "technical docs"), action(front, fl["label"]), action(tree.github(path), "GitHub", external=True),
          action(raw_href, raw_label, external=raw_href.startswith("https:")),
          action("https://github.com/" + cfg["repo"], "repository", external=True)],
         "".join(siblings),
@@ -1631,10 +1636,10 @@ def render_source(tree, entry):
     doc += "</article>\n"
     doc += shell_close(
         tree, page,
-        [action(index, "documents"), action(diagrams, fl["label"]),
+        [action(index, "technical docs"), action(diagrams, fl["label"]),
          action(tree.github(path), "GitHub", external=True), action(rel_raw, "raw file")],
         '      <li data-surface-nav-current></li>\n',
-        [action(index, "documents"), action(rel_fig, "open figure"),
+        [action(index, "technical docs"), action(rel_fig, "open figure"),
          action(tree.github(path), "source on GitHub", external=True)] + off_path(tree))
     return doc
 

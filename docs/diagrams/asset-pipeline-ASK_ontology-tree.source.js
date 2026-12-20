@@ -5,7 +5,7 @@
    of where they live (Axis B / inheritance) or when they are produced
    (Axis D / runtime). Conceptual basis: docs/layer-disambiguation-note-v1.md.
 
-   Rendered by the horizontal diagram-tree engine (diagrams-engine.js,
+   Rendered by the horizontal diagram-tree engine (diagrams-static-H-engine.js,
    window.DIAGRAMS.render) — the same top-aligned left-to-right cascade as the
    architecture tree. A classification (a wide branching tree, not a chain)
    reads best as a horizontal cascade.

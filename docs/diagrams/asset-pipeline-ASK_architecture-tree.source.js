@@ -1,6 +1,6 @@
 /* asset-pipeline-ASK_architecture-tree.source.js
    Source data for the pipeline architecture tree diagram.
-   Renderable by diagrams-engine.js.
+   Renderable by diagrams-static-H-engine.js.
 
    D04 // pipeline architecture tree // source-v9 // 2026-12-13
    v9 (2026-12-13): public identity on the root label only. Render held at render-v17.

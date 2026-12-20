@@ -255,7 +255,7 @@ export class World {
     const w = this;
     const fieldObj = (t, f) => ({ id: f.id, name: f.name, type: f.type, options: f.kind === 'select' ? { choices: f.opts.choices.map(n => ({ id: `sel${n}`, name: n })) } : f.kind === 'link' ? { linkedTableId: w.t(f.opts.table).id } : null });
     return {
-      id: 'appSIMULATED00000', name: 'AP-ASK demo (simulated)',
+      id: 'appSIMULATED00000', name: 'pipeline demo (simulated)',
       getTable(x) {
         const t = w.t(x);
         const recId = r => (typeof r === 'string' ? r : r && r.id);

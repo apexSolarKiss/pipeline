@@ -137,6 +137,7 @@
 <link rel="stylesheet" href="diagrams/_dsa-tokens/three-functions.css">
 <link rel="stylesheet" href="figures/diagram-reader.css">
 <link rel="stylesheet" href="figures/reader.css">
+<link rel="stylesheet" href="figures/chamber.css">
 </head>
 <body>
 <div class="surface" data-pipeline-home>
@@ -197,10 +198,150 @@
           <p class="doc-lede"><strong>pipeline</strong> is an open-source reference architecture for carrying that intent into commercial image production. It translates a brand’s visual language, references, creative choices, and business requirements into a structure for directing the work. Its purpose is to keep the brand’s intent in command of what gets made and selected, rather than let model defaults dictate the image and visual appeal alone determine which candidate becomes an approved asset.</p>
         </div>
       </header>
-      <figure class="ap-figure">
-        <a class="ap-figure-link surface-attention-edge" href="images/intent-to-governed-asset.png">
-          <img src="images/intent-to-governed-asset.png" width="2720" height="1530" loading="lazy" decoding="async" alt="Conceptual illustration. A magenta beam labeled Creative Intent enters a transparent glass cylinder through iris blades labeled Aperture. Inside the cylinder, labeled Execution Span, small glass cubes labeled Variance float beneath a handle-shaped bracket labeled Creative Discretion. A circular arrow labeled Selection marks one cube, and an arrow leads out of the cylinder to a nested cube labeled Governed Asset.">
-        </a>
+      <figure class="ap-figure" id="chamber" aria-label="Explore the chamber">
+        <div id="ch-stage">
+          <a class="ap-figure-link surface-attention-edge" id="ch-original" href="images/intent-to-governed-asset.png" target="_blank" rel="noopener">
+            <img id="ch-art" width="2720" height="1530" alt="Conceptual illustration. A magenta beam labeled Creative Intent enters a transparent glass cylinder through iris blades labeled Aperture. Inside the cylinder, labeled Execution Span, small glass cubes labeled Variance float beneath a handle-shaped bracket labeled Creative Discretion. A circular arrow labeled Selection marks one cube, and an arrow leads out of the cylinder to a nested cube labeled Governed Asset." src="images/intent-to-governed-asset.png" decoding="async" loading="eager">
+          </a>
+          <svg id="ch-map" viewBox="0 0 2720 1530" aria-hidden="true" focusable="false" hidden>
+            <g data-region="discretion">
+        <rect class="label" x="1368" y="76" width="716" height="119" rx="36"/>
+        <path d="M1396 470 L1396 351 Q1397 273 1476 263 L1675 242 Q1690 241 1704 219 Q1724 192 1762 217 Q1781 235 1800 230 L1964 210 Q2053 208 2051 289 L2050 401 L1982 402 L1982 286 Q1984 257 1960 262 L1797 282 Q1768 284 1742 266 Q1729 288 1696 293 L1487 317 Q1464 318 1464 357 L1464 477 L1428 480 Z"/>
+      </g>
+      <g data-region="variance">
+        <rect class="label" x="1631" y="299" width="351" height="108" rx="32"/>
+        <path class="wire" d="M1576 572 L1806 408 L1978 601 M1806 408 L1730 577"/>
+        <path d="M1499 563 L1565 542 1611 560 1619 636 1546 662 1506 640 Z
+          M1650 551 L1728 538 1791 559 1791 651 1706 670 1650 649 Z
+          M1838 540 L1884 531 1925 542 1925 602 1876 611 1839 600 Z
+          M1913 637 L1963 596 2045 586 2076 679 2026 720 1941 731 Z
+          M1767 661 L1812 650 1851 664 1851 724 1803 734 1767 719 Z
+          M1554 702 L1638 691 1651 798 1577 815 Z
+          M1638 711 L1709 699 1756 717 1758 808 1679 821 1643 806 Z
+          M1580 833 L1619 826 1638 831 1639 891 1585 900 Z
+          M1622 888 L1710 874 1764 914 1754 1007 1675 1024 1612 981 Z
+          M1943 966 Q1976 948 1994 910 L2019 917 2020 977 1966 989 1943 980 Z"/>
+      </g>
+      <g data-region="aperture">
+        <rect class="label" x="1051" y="300" width="344" height="114" rx="34"/>
+        <path class="wire" d="M1209 411 L1321 674"/>
+        <path d="M1286 605 C1356 584 1432 683 1458 817 C1482 954 1448 1044 1382 1065 C1314 1084 1232 991 1204 857 C1177 722 1213 628 1286 605 Z"/>
+      </g>
+
+      <g data-region="intent">
+        <rect class="label" x="796" y="647" width="342" height="184" rx="36" transform="rotate(-6 967 739)"/>
+        <path d="M-16 966 L1191 790 Q1190 853 1217 903 L-16 1103 Z"/>
+      </g>
+      <g data-region="execution">
+        <rect class="label" x="837" y="1263" width="629" height="126" rx="36"/>
+        <path class="wire" d="M1459 1322 L1589 1118"/>
+        <path d="M1510 1080 L1715 1046 1723 1065 1731 1043 1924 1006 1939 1032 1945 1005 2118 971 2151 996 Q2100 1082 1981 1096 L1492 1174 Z"/>
+      </g>
+      <g data-region="selection">
+        <rect class="label" x="2057" y="1169" width="400" height="122" rx="34"/>
+        <path class="wire" d="M2070 1188 L1913 931"/>
+        <path d="M2011 874 L2042 882 2006 798 C1961 679 1760 676 1749 838 C1740 1007 1968 1033 2011 874 Z"/>
+      </g>
+      <g data-region="governed">
+        <rect class="label" x="2198" y="381" width="388" height="185" rx="36"/>
+        <path d="M2236 592 L2405 565 2541 608 2535 816 2375 849 2231 799 Z"/>
+      </g>
+
+          </svg>
+        </div>
+        <figcaption>
+          <div class="bar">
+            <button class="surface-disclosure-trigger" id="ch-explore" type="button" hidden aria-expanded="false" aria-controls="ch-topics">
+              <span class="surface-disclosure-label">Explore the chamber</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span>
+            </button>
+            <span class="barTitle" id="ch-caption">Explore the chamber</span>
+            <span class="context"><span class="cue" hidden>Choose a label or object</span><span class="example">Worked example <span aria-hidden="true">&gt;&gt;</span> Spring Refresh</span></span>
+            <a id="ch-full" class="surface-text-link" target="_blank" rel="noopener" href="images/intent-to-governed-asset.png">Full-size PNG<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+          </div>
+          <div id="ch-topics" role="group" aria-label="Chamber topics" hidden></div>
+          <div id="ch-announce" class="sr" role="status" aria-atomic="true"></div>
+          <section hidden class="surface-panel insight" id="ch-panel" aria-labelledby="ch-topic-title">
+            <div class="head">
+              <h3 id="ch-topic-title"></h3>
+              <button id="ch-close" class="surface-action" type="button" aria-label="Close explanation" title="Close">
+                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3 13 13M13 3 3 13"/></svg>
+              </button>
+            </div>
+            <div class="content"></div>
+          </section>
+          <div id="ch-fallback">
+            <details data-key="intent">
+              <summary>Creative Intent</summary>
+              <div class="answer">
+                <h4>What should the image express?</h4>
+                <p>The Spring Refresh hero should make a seasonal offer feel like a fresh start. Warm daylight and the arrangement of bath textiles help carry that idea.</p>
+                <div class="read">
+                  <a target="_blank" rel="noopener" class="surface-text-link" href="problem-and-approach.md#the-problem">What the brief carries</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="aperture">
+              <summary>Aperture</summary>
+              <div class="answer">
+                <h4>What can change?</h4>
+                <p>The brief left the textile arrangement, crop and placement of clear space open. Bright daylight and room for the offer were required.</p>
+                <div class="read">
+                  <a target="_blank" rel="noopener" class="surface-text-link" href="creative-discretion-doctrine-v1.md#the-bounded-generativity-topology">How the brief sets limits</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="discretion">
+              <summary>Creative Discretion</summary>
+              <div class="answer">
+                <h4>Where does judgment enter?</h4>
+                <p>The first images crowded the space for the offer. Should the team move the headline or rearrange the scene? The team chose to move the robe and keep the headline at the upper left.</p>
+                <div class="read">
+                  <a class="surface-text-link" href="#where-judgment-enters">Where judgment enters</a><a class="surface-text-link" href="#the-spring-refresh-brief">Read the brief</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="execution">
+              <summary>Execution Span</summary>
+              <div class="answer">
+                <h4>How did the team make the images?</h4>
+                <p>After six takes, the team revised the instructions to the image generator. Run the ledge along the wall, fold or drape the robe and keep the upper left clear for the headline. The team made one more image.</p>
+                <div class="read">
+                  <a class="surface-text-link" href="#what-changed-after-six-takes">What changed after six takes</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="variance">
+              <summary>Variance</summary>
+              <div class="answer">
+                <h4>What options came back?</h4>
+                <p>The first six images varied in ways the team hadn’t anticipated. A robe hung from a hook and a bench jutted out into the room. The revised instructions produced a seventh image. The curator considered all seven.</p>
+                <div class="read">
+                  <a target="_blank" rel="noopener" class="surface-text-link" href="creative-discretion-doctrine-v1.md#why-the-distinctions-are-load-bearing">Why judgment matters</a><a class="surface-text-link" href="#why-six-plus-one">Why six plus one?</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="selection">
+              <summary>Selection</summary>
+              <div class="answer">
+                <h4>Why this image?</h4>
+                <p>The curator felt the seventh take best conveyed a fresh start. The open wall gave the designer room for the headline. Could the light on that wall already be doing some of the work of the words?</p>
+                <div class="read">
+                  <a class="surface-text-link" href="#the-creative-act-of-selection">The creative act of selection</a>
+                </div>
+              </div>
+            </details>
+            <details data-key="governed">
+              <summary>Governed Asset</summary>
+              <div class="answer">
+                <h4>What did approval cover?</h4>
+                <p>The team accepted the seventh image as the Spring Refresh hero. The record connects that version to the original take and preserves who chose it and why. The supporting shot stayed on hold.</p>
+                <div class="read">
+                  <a class="surface-text-link" href="#what-approval-covered">What approval covered</a>
+                </div>
+              </div>
+            </details>
+          </div>
+        </figcaption>
       </figure>
       <section class="doc-section">
         <h3 class="doc-section-title" id="ap-ask-resemblance-is-not-yet-direction">Resemblance is not yet direction</h3>
@@ -358,6 +499,91 @@
         </nav>
       </section>
     </article>
+    <div id="spring-library">
+      <article id="spring-A" class="doc-flow spring-article" aria-labelledby="spring-title-A">
+        <header class="doc-titled">
+          <h2 id="spring-title-A" tabindex="-1" class="doc-title">Leave room for the offer</h2>
+          <p class="doc-lede"><em>Spring Refresh is a demonstration for a fictional home-goods brand. ASK chose the main image for the offer from seven generated takes.</em></p>
+        </header>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="the-spring-refresh-brief">The Spring Refresh brief</h3>
+          <div class="doc-prose">
+            <p class="doc-body">Make the main image for a spring promotion. Someone looking at it should feel how little it might take to give a familiar bathroom a fresh start.</p>
+            <p class="doc-body">Work with everyday bath textiles in warm, soft daylight. Stay close to the colors of unbleached linen, cream and pale wood. Let us see the weave of the linen and the loops in the cotton. Leave enough quiet space for a designer to set the headline and the offer.</p>
+            <p class="doc-body">Choose the pieces, arrange them and frame the picture as you see fit. You can also decide how much space to leave for the words and where to put it.</p>
+          </div>
+        </section>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="where-judgment-enters">Where judgment enters</h3>
+          <div class="doc-prose">
+            <p class="doc-body">Where would you put a bathrobe?</p>
+            <p class="doc-body">A hook on the wall seems reasonable. In fact, that’s where the robe turned up in the first round of images for <em>Spring Refresh</em>.</p>
+            <p class="doc-body">Now imagine you’re the designer. Where would you put the headline?</p>
+            <p class="doc-body">In the first six images, the light and color were close to what the team had in mind. The composition gave them trouble. In some frames, objects encroached on the space the designer needed.</p>
+            <p class="doc-body">The team could move the words or rearrange the scene. Which would do more for the picture? Either choice was open to them. Giving up the space for the offer altogether, however, would have meant changing the brief.</p>
+            <p class="doc-body">The team chose to bring the robe down alongside the other textiles and give the headline a wall of its own. So the team had already exercised creative judgment before the seventh picture existed.</p>
+          </div>
+        </section>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="what-changed-after-six-takes">What changed after six takes</h3>
+          <div class="doc-prose">
+            <p class="doc-body">The <em>Spring Refresh</em> brief left the position of the headline open. The team chose the upper left when it first described the picture to the image generator.</p>
+            <p class="doc-body">Here’s the change in direction, condensed from the two prompts.</p>
+            <p class="doc-body"><strong>First pass</strong></p>
+            <blockquote class="doc-quote">
+            <p>Arrange a linen towel, a bath mat and a white robe on a pale surface near a window. Leave generous space above and to the left for the headline and the offer.</p></blockquote>
+            <p class="doc-body">Among the results were a bench jutting out into the room and a robe on a hook. The team could now be much more precise about what belonged where.</p>
+            <p class="doc-body"><strong>Revised pass</strong></p>
+            <blockquote class="doc-quote">
+            <p>Run a low wooden ledge along the wall. Fold the robe or drape it with the towels. Keep the upper left of the wall clear and evenly lit. A window can light the scene, but keep the window itself, the hooks and the textiles out of that part of the picture.</p></blockquote>
+            <p class="doc-body">The team generated one more image. In that seventh take, the robe was draped, the ledge followed the wall and the designer had a clear space for the offer.</p>
+          </div>
+        </section>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="why-six-plus-one">Why six plus one?</h3>
+          <div class="doc-prose">
+            <p class="doc-body">The seven images for <em>Spring Refresh</em> came from two sets of instructions. That’s easy to miss once you’ve picked a favorite.</p>
+            <p class="doc-body">In the first six, the image generator found several ways to arrange the same textiles near a window. To get the seventh, the team narrowed the possibilities. Even then, the robe could have been folded or draped.</p>
+            <p class="doc-body">Suppose you inherit the job next spring and all you have to go on is the winning picture. Does this brand always drape its robes?</p>
+            <p class="doc-body">Read the two sets of instructions and you have your answer. Draping the robe was one solution to a problem in this particular picture. You’re free to hang it on a hook next spring if that suits the new brief.</p>
+            <p class="doc-body spring-next"><a class="surface-text-link" href="#the-creative-act-of-selection">How the curator chose</a></p>
+            <p class="doc-meta spring-essays"><em>Further reading // <a class="surface-text-link" target="_blank" rel="noopener" href="https://atomicspacekitten.substack.com/p/creative-discretion-is-not-creative">Creative Discretion Is Not Creative Intent</a></em></p>
+          </div>
+        </section>
+        <a class="surface-action surface-action--secondary spring-return" href="#ch-stage">Back to chamber</a>
+      </article>
+      <article id="spring-B" class="doc-flow spring-article" aria-labelledby="spring-title-B">
+        <header class="doc-titled">
+          <h2 id="spring-title-B" tabindex="-1" class="doc-title">Which picture would you run?</h2>
+        </header>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="the-creative-act-of-selection">The creative act of selection</h3>
+          <div class="doc-prose">
+            <p class="doc-body">The curator chose the seventh take for <em>Spring Refresh</em>. With the robe draped on a low ledge and a clear stretch of wall above it, the picture left the designer room to place the offer. Of the seven, the curator judged it the strongest expression of a fresh start.</p>
+            <p class="doc-body">But why would you want quite so much empty wall in a photograph of bath textiles?</p>
+            <p class="doc-body">Imagine giving the same contact sheet to two editors. One needs a picture to sell the robe. The other needs the opening image for <em>Spring Refresh</em>. The first editor might choose a frame close enough to see how the collar turns back on itself. The second might give half the picture to a sunlit wall.</p>
+            <p class="doc-body">Now give both editors the <em>Spring Refresh</em> brief. Suppose they’ve narrowed the choice to two frames. In both, the headline fits. In one, you can almost see the stylist pushing the towels out of the way to make room for the type. In the other, what you notice first is how much light there is in the room.</p>
+            <p class="doc-body">Which would you run?</p>
+            <p class="doc-body">In that second picture, the space does some of the work of the headline before the designer sets a word of it.</p>
+            <p class="doc-body">A photographer makes a choice like this at the camera. A picture editor chooses again, pencil in hand, looking over a contact sheet. The editor can change what the story says without changing a single photograph.</p>
+            <p class="doc-body">The curator looking at seven generated images has much the same opportunity. For someone who sees only the chosen picture, that choice determines what a fresh start looks like.</p>
+          </div>
+        </section>
+        <section class="doc-section">
+          <h3 class="doc-section-title" tabindex="-1" id="what-approval-covered">What approval covered</h3>
+          <div class="doc-prose">
+            <p class="doc-body">Imagine you’re the designer picking up <em>Spring Refresh</em> the following morning. You have seven pictures and a message that says “Approved.”</p>
+            <p class="doc-body">Which file do you open?</p>
+            <p class="doc-body">For <em>Spring Refresh</em>, you can open the accepted image directly from the job record. It’s take seven, chosen by ASK as marketing curator and approved as the main image for the offer. The record connects that version to the original take and tells you why it was chosen.</p>
+            <p class="doc-body">Here, a single record preserves both the choice and the approval. You can hear the difference if you imagine a colleague saying, “That’s my pick. I still need the client to sign off.”</p>
+            <p class="doc-body">There was also a second picture in the brief, intended to support the main one. That shot stayed on hold. Nobody had made it.</p>
+            <p class="doc-body">Now suppose you need a square crop. It shows off the robe beautifully, but it takes away the clear wall. The approval tells you exactly which image to start from. You still have to ask whether the new crop can carry the offer, and who can approve it for that use.</p>
+            <p class="doc-meta spring-essays"><em>Further reading // <a class="surface-text-link" target="_blank" rel="noopener" href="https://atomicspacekitten.substack.com/p/the-creative-act-of-selection">The Creative Act of Selection</a> · <a class="surface-text-link" target="_blank" rel="noopener" href="https://atomicspacekitten.substack.com/p/selection-is-not-governance">Selection Is Not Governance</a></em></p>
+          </div>
+        </section>
+        <a class="surface-action surface-action--secondary spring-return" href="#ch-stage">Back to chamber</a>
+      </article>
+    </div>
   </main>
 
   <footer class="surface-footer">
@@ -396,5 +622,6 @@
 <script src="figures/drawings.js"></script>
 <script src="figures/diagram-reader.js"></script>
 <script src="figures/reader.js"></script>
+<script src="figures/chamber.js"></script>
 </body>
 </html>

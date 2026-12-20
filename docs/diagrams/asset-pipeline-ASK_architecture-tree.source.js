@@ -1,5 +1,5 @@
 /* asset-pipeline-ASK_architecture-tree.source.js
-   Source data for the asset-pipeline-ASK architecture tree diagram.
+   Source data for the pipeline architecture tree diagram.
    Renderable by diagrams-engine.js.
 
    D04 // pipeline architecture tree // source-v9 // 2026-12-13

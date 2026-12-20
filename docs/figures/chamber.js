@@ -275,6 +275,16 @@
       activeStory=null;
       window.scrollTo({top:originY,behavior:'instant'});
       const target=sourceLink?.isConnected ? sourceLink : close;
+      const topic=selected;
+      depth=0;
+      focusSource(target);
+      // Chrome may focus the fragment after popstate on a direct chamber entry.
+      if(location.hash==='#ch-stage') requestAnimationFrame(()=>{
+        if(dialog.open || location.hash!=='#ch-stage' || document.activeElement!==stage) return;
+        if(topic===selected && target.isConnected) focusSource(target);
+      });
+    }
+    function focusSource(target) {
       target.focus({preventScroll:true});
       const rect=target.getBoundingClientRect(), foot=parseFloat(getComputedStyle(root).scrollPaddingBottom)||0;
       if(rect.top<safeTop() || rect.bottom>innerHeight-foot-4) {
@@ -283,7 +293,6 @@
         if(currentRect.top<safeTop() || currentRect.bottom>innerHeight-foot)
           target.scrollIntoView({block:'center',behavior:'instant'});
       }
-      depth=0;
     }
     // Browser Back walks individual readings. The explicit return skips the whole
     // reading sequence, including a first section opened directly from its URL.

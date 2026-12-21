@@ -80,3 +80,64 @@
   .pipeline-stage,
   .pipeline-skip { display: none !important; }
 }
+
+/* Preserve every box the shell measures, including the mobile handoff.
+   At rest the pipe core is 116px and the control stays 52px tall. */
+:root[data-surface-nav-mode="desktop"] .surface[data-pipeline-home][data-surface-identity="expanded"] .surface-identity button.pipeline-identity-mark,
+:root[data-surface-nav-mode="mobile"] .surface[data-pipeline-home] ~ .surface-nav-seat button.pipeline-identity-mark[data-surface-identity-compact] {
+  --pipe-core: 116px;
+  --pipe-art-w: calc(var(--pipe-core) * 1440 / 1221);
+  --pipe-art-h: calc(var(--pipe-art-w) * 1034 / 2045);
+  --pipe-p: 1;
+  width: var(--pipe-core);
+  height: 52px;
+  overflow: visible;
+}
+/* Borrow progress from the shell's own measured height. The original
+   opening is untouched, even before the first measurement. */
+:root[data-surface-nav-mode="desktop"]:not([data-surface-identity-compact]) .surface[data-pipeline-home][data-surface-identity="expanded"] .surface-identity button.pipeline-identity-mark {
+  /* Either direction is possible in a very short viewport. At equal
+     heights the travel is zero and the shell owns the handoff. */
+  --pipe-range: calc(var(--surface-identity-symbol-h) - var(--surface-identity-compact-height));
+  --pipe-delta: calc(var(--surface-identity-symbol-h) - var(--surface-identity-h));
+  --pipe-span: max(0.01px, var(--pipe-range), calc(-1 * var(--pipe-range)));
+  --pipe-change: max(var(--pipe-delta), calc(-1 * var(--pipe-delta)));
+  /* With neither math operation, follow the native transition until
+     the shell signals compact, then apply the larger endpoint. */
+  --pipe-p: 0;
+  --pipe-old-w: calc(var(--surface-identity-compact-height) * 2045 / 1034);
+  width: calc(var(--surface-identity-w) + var(--pipe-p) * (var(--pipe-core) - var(--pipe-old-w)));
+  height: var(--surface-identity-h);
+}
+/* Both routes yield the same fraction of the travel. Earlier engines
+   can recover a length ratio as the tangent of its angle. */
+@supports (width: calc(1px * tan(atan2(1px, 1px)))) {
+  :root[data-surface-nav-mode="desktop"]:not([data-surface-identity-compact]) .surface[data-pipeline-home][data-surface-identity="expanded"] .surface-identity button.pipeline-identity-mark {
+    --pipe-p: clamp(0, tan(atan2(var(--pipe-change), var(--pipe-span))), 1);
+  }
+}
+@supports (width: calc(1px * (1px / 1px))) {
+  :root[data-surface-nav-mode="desktop"]:not([data-surface-identity-compact]) .surface[data-pipeline-home][data-surface-identity="expanded"] .surface-identity button.pipeline-identity-mark {
+    --pipe-p: clamp(0, calc(var(--pipe-change) / var(--pipe-span)), 1);
+  }
+}
+/* Extend the complete original bitmap past the focus and hit frame,
+   accounting for the asymmetric margins. All offsets are zero at the top. */
+:root[data-surface-nav-mode="desktop"] .surface[data-pipeline-home][data-surface-identity="expanded"] .surface-identity button.pipeline-identity-mark > img,
+:root[data-surface-nav-mode="mobile"] .surface[data-pipeline-home] ~ .surface-nav-seat button.pipeline-identity-mark[data-surface-identity-compact] > img {
+  position: absolute;
+  pointer-events: none;
+  max-width: none;
+  left: calc(-1 * var(--pipe-p) * var(--pipe-art-w) * 120 / 1440);
+  top: calc(-1 * var(--pipe-p) * var(--pipe-art-h) * 115 / 728);
+  width: calc(100% + var(--pipe-p) * (var(--pipe-art-w) - var(--pipe-core)));
+  height: calc(100% + var(--pipe-p) * (var(--pipe-art-h) - 52px));
+}
+
+/* 320 × 162 PNG. Size by its 270 × 120 core at [27, 26].
+   Keep the shell’s button and document flow intact. The halo never owns input. */
+.surface-mark > img.pipeline-compact-symbol {
+  pointer-events: none;
+  transform-origin: top left;
+  transform: translate(-10%, calc(50% - 100% * 86 / 162 * 320 / 270)) scale(calc(320 / 270));
+}
